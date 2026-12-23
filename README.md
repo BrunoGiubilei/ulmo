@@ -1,0 +1,172 @@
+# Ulmo
+
+Short-term rain forecasting (nowcasting) for the IPMet/UNESP weather radars
+in Bauru and Presidente Prudente, Brazil.
+
+The IPMet website shows current rain on a static infographic. Ulmo pulls that
+same data into a map with animation, **advects** the rain cells using IPMet's
+official motion vectors (CTREC), and answers two questions for any point you
+choose:
+
+- **Will it rain here? When?**
+- **If it is raining, when will it stop?**
+
+Pick any city inside radar coverage, use the browser GPS, drag the marker, or
+save favourite points ("Home", "Work"). Every query is kept in a local SQLite
+history. The interface is in Brazilian Portuguese; this document is in English.
+
+## Quick start (desktop)
+
+Requirements: **Python 3.9+**. No third-party packages.
+
+```bash
+git clone git@github.com:BrunoGiubilei/ulmo.git
+cd ulmo
+./ulmo.py
+```
+
+That starts a local server on `http://127.0.0.1:8765/` and opens it in the
+browser. Options:
+
+```bash
+./ulmo.py --porta 9000          # another port
+./ulmo.py --ponto -21.0,-47.0   # start at another point (lat,lon)
+./ulmo.py --sem-navegador      # just run the server
+./ulmo.py monitor              # watch the rain and notify (Termux)
+./ulmo.py monitor --uma-vez    # a single check, for testing
+```
+
+The server only runs while you keep it open. On start it fetches the latest
+radar frames, computes the forecast and serves the page. Downloads are cached
+in `dados/`, so restarts are fast.
+
+## On the phone (Termux)
+
+```bash
+./instalar-termux.sh
+```
+
+This installs `python` and `termux-api`, and creates two launchers for the
+Termux:Widget. Then:
+
+1. Install **Termux:API** and **Termux:Widget** (F-Droid).
+2. From the widget, run **Ulmo-servidor** to start the web app.
+3. Open `http://localhost:8765` in the browser and install Ulmo as an app (PWA).
+4. Allow notifications and disable battery optimisation for Termux.
+5. Run **Ulmo-monitor** to get rain alerts with sound even when the app is closed.
+
+`localhost` is a secure context, so GPS, PWA installation and notifications all
+work without a certificate or tunnel. The monitor uses `termux-notification`
+(plus `termux-wake-lock`) to keep running in the background.
+
+> Background web tricks (such as playing silent audio) do not keep a mobile
+> browser alive reliably. The Termux monitor is the part that actually runs
+> when the browser is closed.
+
+## Where the data comes from
+
+There is no official API; Ulmo uses the same public services as the IPMet
+viewer (`ipmetradar.com.br/radargis/`):
+
+| Data | Endpoint |
+| --- | --- |
+| Radar frame list | `/radargis/frames.php?p=ppi&n=12` |
+| Radar image (WMS) | `/cgi-bin/mapserv.fcgi?map=<mapfile>&LAYERS=merged&…` |
+| Motion vectors | `/alerta/dados/ctrec/{metadata.json,u.bin,v.bin}` |
+| City alerts | `/radargis/alerta-cidades.php` |
+
+Images are requested in `EPSG:4326` over the same extent as the CTREC grid
+(`-54, -24.5, -46.5075, -19.505`), so every PNG pixel maps exactly to a known
+geographic position.
+
+The city catalogue comes from **IBGE** municipality meshes (SP, MG, PR, MS),
+generated once by `scripts/gera_cidades.py` and embedded in
+`ulmo/cidades.json` (853 municipalities inside radar coverage).
+
+## How the forecast works
+
+1. The radar PNGs are decoded and each colour is mapped to an intensity level
+   (the IPMet ramp goes from cyan to magenta).
+2. Rain rate in mm/h is estimated with the radar relation `Z = 200·R^1.6`.
+3. Cells are transported with the CTREC vectors (m/s) for +7.5, +15, … +60
+   minutes, with a decay (40 min half-life) to represent dissipation.
+4. A 12-member ensemble perturbs the vectors to estimate the probability of
+   rain at each lead time for the chosen point.
+5. The summary ("rain arriving", "should stop in ~X min") comes from the
+   ensemble median and probability.
+
+The official **1-hour accumulation** product is compared with the integral of
+the PPI rates over the same hour; the median ratio becomes an intensity
+adjustment factor, shown in the UI. The latest **IR satellite** frame can be
+enabled as a cloud layer and gives the cloud-top temperature at the point,
+useful when it sits at the edge of radar range.
+
+## Features
+
+- **Any city in coverage**, accent-insensitive search, browser GPS and a
+  draggable marker.
+- **Saved points** with a monitoring flag.
+- **History in SQLite** (`dados/ulmo.db`, WAL): cities, points, queries,
+  forecast series, notifications and settings (auto-pruned after 90 days).
+- **Animated timeline** of observed and forecast frames.
+- **Extra layers**: IR satellite and official 1-hour accumulation.
+- **PWA**: installable, versioned by a hash of the UI files, with an
+  "update available" banner and offline shell.
+- **Notifications**: local while the app is open; Android notifications from
+  the Termux monitor when it is closed.
+
+## PWA and versioning
+
+The UI is an installable PWA (`manifest.webmanifest`, icons generated by the
+project itself, a service worker that caches the shell). The version is a hash
+of the files in `web/`; when anything changes the app shows
+"New version available · Update" and swaps the service worker immediately.
+
+## GitHub Pages
+
+GitHub Pages can only serve static files, so the Python backend (radar
+fetching, nowcasting, SQLite, notifications) cannot run there. The Pages site
+at <https://brunogiubilei.github.io/ulmo/> is a project landing page with
+instructions; the app itself runs locally (desktop or Termux).
+
+## Limitations
+
+- Coverage is limited to the radar range. The useful radius is about 240 km;
+  São Sebastião do Paraíso is ~264 km from Bauru, at the edge (Ulmo warns
+  about this in the UI).
+- Pure advection does not model cells that are born or dissipate; confidence
+  drops quickly after 30–60 minutes.
+- The mm/h rate is an **estimate** from colours (the official legend has no
+  numeric values per colour) and the accumulation adjustment is rough.
+- Not an official alert source. In risky situations follow the Civil Defence
+  and INMET.
+
+## Project layout
+
+```
+ulmo.py            entry point (server and monitor)
+ulmo/config.py     constants (extent, radars, default point)
+ulmo/fontes.py     IPMet downloads and caching
+ulmo/png.py        PNG reader/writer on the standard library
+ulmo/grade.py      colour ramp, georeferencing, mm/h, accumulation
+ulmo/nowcast.py    advection, ensemble and forecast summary
+ulmo/web.py        HTTP server and API
+ulmo/db.py         SQLite (points, queries, notifications)
+ulmo/cidades.py    IBGE catalogue and city search
+ulmo/monitor.py    background watcher and notifications
+ulmo/texto.py      text normalisation
+ulmo/cidades.json  embedded catalogue
+web/               UI (Leaflet, HTML/CSS/JS, manifest, service worker)
+scripts/           catalogue and icon generators
+dados/             frame cache, vectors and database (created at runtime)
+```
+
+## Credits
+
+- Radar, satellite and motion vectors: **IPMet/UNESP**.
+- Municipality data: **IBGE**.
+- Basemap: **OpenStreetMap**.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

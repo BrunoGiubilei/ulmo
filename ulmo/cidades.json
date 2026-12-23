@@ -1,0 +1,5973 @@
+[
+{
+"id": 4100103,
+"nome": "Abatiá",
+"uf": "PR",
+"lat": -23.2974,
+"lon": -50.3384
+},
+{
+"id": 3500105,
+"nome": "Adamantina",
+"uf": "SP",
+"lat": -21.5785,
+"lon": -51.0645
+},
+{
+"id": 3500204,
+"nome": "Adolfo",
+"uf": "SP",
+"lat": -21.2849,
+"lon": -49.6581
+},
+{
+"id": 3500303,
+"nome": "Aguaí",
+"uf": "SP",
+"lat": -22.0392,
+"lon": -47.0459
+},
+{
+"id": 3500709,
+"nome": "Agudos",
+"uf": "SP",
+"lat": -22.5614,
+"lon": -49.1105
+},
+{
+"id": 3500758,
+"nome": "Alambari",
+"uf": "SP",
+"lat": -23.5445,
+"lon": -47.8654
+},
+{
+"id": 3101409,
+"nome": "Albertina",
+"uf": "MG",
+"lat": -22.1918,
+"lon": -46.6009
+},
+{
+"id": 3500808,
+"nome": "Alfredo Marcondes",
+"uf": "SP",
+"lat": -21.9345,
+"lon": -51.4006
+},
+{
+"id": 3500907,
+"nome": "Altair",
+"uf": "SP",
+"lat": -20.5448,
+"lon": -49.0932
+},
+{
+"id": 3501004,
+"nome": "Altinópolis",
+"uf": "SP",
+"lat": -21.0234,
+"lon": -47.395
+},
+{
+"id": 3501103,
+"nome": "Alto Alegre",
+"uf": "SP",
+"lat": -21.6022,
+"lon": -50.1739
+},
+{
+"id": 4100608,
+"nome": "Alto Paraná",
+"uf": "PR",
+"lat": -23.0548,
+"lon": -52.3237
+},
+{
+"id": 4128625,
+"nome": "Alto Paraíso",
+"uf": "PR",
+"lat": -23.5619,
+"lon": -53.8132
+},
+{
+"id": 4100707,
+"nome": "Alto Piquiri",
+"uf": "PR",
+"lat": -24.105,
+"lon": -53.4003
+},
+{
+"id": 4100509,
+"nome": "Altônia",
+"uf": "PR",
+"lat": -23.9216,
+"lon": -53.954
+},
+{
+"id": 3501152,
+"nome": "Alumínio",
+"uf": "SP",
+"lat": -23.5278,
+"lon": -47.2893
+},
+{
+"id": 3501509,
+"nome": "Alvinlândia",
+"uf": "SP",
+"lat": -22.4344,
+"lon": -49.7578
+},
+{
+"id": 4100806,
+"nome": "Alvorada do Sul",
+"uf": "PR",
+"lat": -22.8184,
+"lon": -51.2658
+},
+{
+"id": 4100905,
+"nome": "Amaporã",
+"uf": "PR",
+"lat": -23.1367,
+"lon": -52.8368
+},
+{
+"id": 3501608,
+"nome": "Americana",
+"uf": "SP",
+"lat": -22.73,
+"lon": -47.2987
+},
+{
+"id": 3501905,
+"nome": "Amparo",
+"uf": "SP",
+"lat": -22.6911,
+"lon": -46.8114
+},
+{
+"id": 3501707,
+"nome": "Américo Brasiliense",
+"uf": "SP",
+"lat": -21.7173,
+"lon": -48.0209
+},
+{
+"id": 3501806,
+"nome": "Américo de Campos",
+"uf": "SP",
+"lat": -20.2804,
+"lon": -49.7612
+},
+{
+"id": 3502002,
+"nome": "Analândia",
+"uf": "SP",
+"lat": -22.1303,
+"lon": -47.6822
+},
+{
+"id": 5000807,
+"nome": "Anaurilândia",
+"uf": "MS",
+"lat": -22.1291,
+"lon": -52.7985
+},
+{
+"id": 4101101,
+"nome": "Andirá",
+"uf": "PR",
+"lat": -23.0147,
+"lon": -50.2739
+},
+{
+"id": 3102605,
+"nome": "Andradas",
+"uf": "MG",
+"lat": -22.0803,
+"lon": -46.5742
+},
+{
+"id": 3502101,
+"nome": "Andradina",
+"uf": "SP",
+"lat": -20.836,
+"lon": -51.3236
+},
+{
+"id": 3502200,
+"nome": "Angatuba",
+"uf": "SP",
+"lat": -23.4704,
+"lon": -48.4554
+},
+{
+"id": 5000856,
+"nome": "Angélica",
+"uf": "MS",
+"lat": -22.072,
+"lon": -53.8752
+},
+{
+"id": 3502309,
+"nome": "Anhembi",
+"uf": "SP",
+"lat": -22.7989,
+"lon": -48.1701
+},
+{
+"id": 3502408,
+"nome": "Anhumas",
+"uf": "SP",
+"lat": -22.3464,
+"lon": -51.4204
+},
+{
+"id": 3502606,
+"nome": "Aparecida d'Oeste",
+"uf": "SP",
+"lat": -20.4558,
+"lon": -50.9187
+},
+{
+"id": 5001003,
+"nome": "Aparecida do Taboado",
+"uf": "MS",
+"lat": -20.0304,
+"lon": -51.2584
+},
+{
+"id": 3502705,
+"nome": "Apiaí",
+"uf": "SP",
+"lat": -24.4034,
+"lon": -48.834
+},
+{
+"id": 4101408,
+"nome": "Apucarana",
+"uf": "PR",
+"lat": -23.5718,
+"lon": -51.4344
+},
+{
+"id": 3503000,
+"nome": "Aramina",
+"uf": "SP",
+"lat": -20.1618,
+"lon": -47.817
+},
+{
+"id": 3503109,
+"nome": "Arandu",
+"uf": "SP",
+"lat": -23.1854,
+"lon": -49.056
+},
+{
+"id": 4101507,
+"nome": "Arapongas",
+"uf": "PR",
+"lat": -23.4303,
+"lon": -51.4193
+},
+{
+"id": 4101606,
+"nome": "Arapoti",
+"uf": "PR",
+"lat": -24.0751,
+"lon": -49.9899
+},
+{
+"id": 4101655,
+"nome": "Arapuã",
+"uf": "PR",
+"lat": -24.3397,
+"lon": -51.8035
+},
+{
+"id": 3503208,
+"nome": "Araraquara",
+"uf": "SP",
+"lat": -21.791,
+"lon": -48.1775
+},
+{
+"id": 3503307,
+"nome": "Araras",
+"uf": "SP",
+"lat": -22.3404,
+"lon": -47.3335
+},
+{
+"id": 4101705,
+"nome": "Araruna",
+"uf": "PR",
+"lat": -23.9518,
+"lon": -52.5767
+},
+{
+"id": 3104007,
+"nome": "Araxá",
+"uf": "MG",
+"lat": -19.6362,
+"lon": -46.991
+},
+{
+"id": 3502754,
+"nome": "Araçariguama",
+"uf": "SP",
+"lat": -23.4357,
+"lon": -47.0808
+},
+{
+"id": 3502804,
+"nome": "Araçatuba",
+"uf": "SP",
+"lat": -21.1364,
+"lon": -50.5771
+},
+{
+"id": 3502903,
+"nome": "Araçoiaba da Serra",
+"uf": "SP",
+"lat": -23.5494,
+"lon": -47.6431
+},
+{
+"id": 3104106,
+"nome": "Arceburgo",
+"uf": "MG",
+"lat": -21.3569,
+"lon": -46.9451
+},
+{
+"id": 3503356,
+"nome": "Arco-Íris",
+"uf": "SP",
+"lat": -21.7569,
+"lon": -50.4103
+},
+{
+"id": 3503406,
+"nome": "Arealva",
+"uf": "SP",
+"lat": -22.0561,
+"lon": -48.9818
+},
+{
+"id": 3503604,
+"nome": "Areiópolis",
+"uf": "SP",
+"lat": -22.6176,
+"lon": -48.6594
+},
+{
+"id": 3503703,
+"nome": "Ariranha",
+"uf": "SP",
+"lat": -21.1861,
+"lon": -48.7869
+},
+{
+"id": 4101853,
+"nome": "Ariranha do Ivaí",
+"uf": "PR",
+"lat": -24.3716,
+"lon": -51.552
+},
+{
+"id": 3503802,
+"nome": "Artur Nogueira",
+"uf": "SP",
+"lat": -22.5536,
+"lon": -47.1436
+},
+{
+"id": 3503950,
+"nome": "Aspásia",
+"uf": "SP",
+"lat": -20.1748,
+"lon": -50.7237
+},
+{
+"id": 4101903,
+"nome": "Assaí",
+"uf": "PR",
+"lat": -23.3901,
+"lon": -50.8598
+},
+{
+"id": 3504008,
+"nome": "Assis",
+"uf": "SP",
+"lat": -22.5966,
+"lon": -50.432
+},
+{
+"id": 4102000,
+"nome": "Assis Chateaubriand",
+"uf": "PR",
+"lat": -24.3695,
+"lon": -53.5746
+},
+{
+"id": 4102109,
+"nome": "Astorga",
+"uf": "PR",
+"lat": -23.2396,
+"lon": -51.7094
+},
+{
+"id": 4102208,
+"nome": "Atalaia",
+"uf": "PR",
+"lat": -23.1225,
+"lon": -52.0616
+},
+{
+"id": 3504107,
+"nome": "Atibaia",
+"uf": "SP",
+"lat": -23.1315,
+"lon": -46.5876
+},
+{
+"id": 3504206,
+"nome": "Auriflama",
+"uf": "SP",
+"lat": -20.6427,
+"lon": -50.5805
+},
+{
+"id": 3504404,
+"nome": "Avanhandava",
+"uf": "SP",
+"lat": -21.4449,
+"lon": -49.9428
+},
+{
+"id": 3504503,
+"nome": "Avaré",
+"uf": "SP",
+"lat": -23.0833,
+"lon": -48.8805
+},
+{
+"id": 3504305,
+"nome": "Avaí",
+"uf": "SP",
+"lat": -22.2023,
+"lon": -49.3221
+},
+{
+"id": 3504602,
+"nome": "Bady Bassitt",
+"uf": "SP",
+"lat": -20.934,
+"lon": -49.4458
+},
+{
+"id": 3504701,
+"nome": "Balbinos",
+"uf": "SP",
+"lat": -21.8847,
+"lon": -49.3241
+},
+{
+"id": 4102406,
+"nome": "Bandeirantes",
+"uf": "PR",
+"lat": -23.1864,
+"lon": -50.3553
+},
+{
+"id": 3505104,
+"nome": "Barbosa",
+"uf": "SP",
+"lat": -21.2988,
+"lon": -49.9188
+},
+{
+"id": 4102505,
+"nome": "Barbosa Ferraz",
+"uf": "PR",
+"lat": -24.11,
+"lon": -52.0808
+},
+{
+"id": 3505203,
+"nome": "Bariri",
+"uf": "SP",
+"lat": -22.0799,
+"lon": -48.7406
+},
+{
+"id": 3505302,
+"nome": "Barra Bonita",
+"uf": "SP",
+"lat": -22.4865,
+"lon": -48.5553
+},
+{
+"id": 3505351,
+"nome": "Barra do Chapéu",
+"uf": "SP",
+"lat": -24.4481,
+"lon": -49.107
+},
+{
+"id": 4102703,
+"nome": "Barra do Jacaré",
+"uf": "PR",
+"lat": -23.1102,
+"lon": -50.1721
+},
+{
+"id": 3505500,
+"nome": "Barretos",
+"uf": "SP",
+"lat": -20.5098,
+"lon": -48.6399
+},
+{
+"id": 3505609,
+"nome": "Barrinha",
+"uf": "SP",
+"lat": -21.2293,
+"lon": -48.0924
+},
+{
+"id": 3505708,
+"nome": "Barueri",
+"uf": "SP",
+"lat": -23.4969,
+"lon": -46.8625
+},
+{
+"id": 3505005,
+"nome": "Barão de Antonina",
+"uf": "SP",
+"lat": -23.5691,
+"lon": -49.5865
+},
+{
+"id": 3505807,
+"nome": "Bastos",
+"uf": "SP",
+"lat": -21.9465,
+"lon": -50.7643
+},
+{
+"id": 5001904,
+"nome": "Bataguassu",
+"uf": "MS",
+"lat": -21.8002,
+"lon": -52.6056
+},
+{
+"id": 3505906,
+"nome": "Batatais",
+"uf": "SP",
+"lat": -20.8645,
+"lon": -47.5899
+},
+{
+"id": 5002001,
+"nome": "Batayporã",
+"uf": "MS",
+"lat": -22.452,
+"lon": -53.1715
+},
+{
+"id": 3506003,
+"nome": "Bauru",
+"uf": "SP",
+"lat": -22.2623,
+"lon": -49.1272
+},
+{
+"id": 3506102,
+"nome": "Bebedouro",
+"uf": "SP",
+"lat": -20.9464,
+"lon": -48.5237
+},
+{
+"id": 4102802,
+"nome": "Bela Vista do Paraíso",
+"uf": "PR",
+"lat": -22.9991,
+"lon": -51.2455
+},
+{
+"id": 3506201,
+"nome": "Bento de Abreu",
+"uf": "SP",
+"lat": -21.3086,
+"lon": -50.8545
+},
+{
+"id": 3506300,
+"nome": "Bernardino de Campos",
+"uf": "SP",
+"lat": -23.0241,
+"lon": -49.496
+},
+{
+"id": 3506409,
+"nome": "Bilac",
+"uf": "SP",
+"lat": -21.4249,
+"lon": -50.4715
+},
+{
+"id": 3506508,
+"nome": "Birigui",
+"uf": "SP",
+"lat": -21.2731,
+"lon": -50.3537
+},
+{
+"id": 4103008,
+"nome": "Boa Esperança",
+"uf": "PR",
+"lat": -24.2661,
+"lon": -52.75
+},
+{
+"id": 3506706,
+"nome": "Boa Esperança do Sul",
+"uf": "SP",
+"lat": -21.9362,
+"lon": -48.4681
+},
+{
+"id": 3506805,
+"nome": "Bocaina",
+"uf": "SP",
+"lat": -22.0986,
+"lon": -48.5238
+},
+{
+"id": 3506904,
+"nome": "Bofete",
+"uf": "SP",
+"lat": -23.1339,
+"lon": -48.2834
+},
+{
+"id": 3507001,
+"nome": "Boituva",
+"uf": "SP",
+"lat": -23.2954,
+"lon": -47.6693
+},
+{
+"id": 3107604,
+"nome": "Bom Jesus da Penha",
+"uf": "MG",
+"lat": -21.014,
+"lon": -46.5304
+},
+{
+"id": 4103206,
+"nome": "Bom Sucesso",
+"uf": "PR",
+"lat": -23.7059,
+"lon": -51.8136
+},
+{
+"id": 3507159,
+"nome": "Bom Sucesso de Itararé",
+"uf": "SP",
+"lat": -24.3117,
+"lon": -49.1685
+},
+{
+"id": 3507308,
+"nome": "Boracéia",
+"uf": "SP",
+"lat": -22.1643,
+"lon": -48.7943
+},
+{
+"id": 3507407,
+"nome": "Borborema",
+"uf": "SP",
+"lat": -21.5987,
+"lon": -49.0603
+},
+{
+"id": 3507456,
+"nome": "Borebi",
+"uf": "SP",
+"lat": -22.6767,
+"lon": -48.9836
+},
+{
+"id": 4103305,
+"nome": "Borrazópolis",
+"uf": "PR",
+"lat": -23.9289,
+"lon": -51.5944
+},
+{
+"id": 3507209,
+"nome": "Borá",
+"uf": "SP",
+"lat": -22.2335,
+"lon": -50.4944
+},
+{
+"id": 3507506,
+"nome": "Botucatu",
+"uf": "SP",
+"lat": -22.8523,
+"lon": -48.4902
+},
+{
+"id": 3507605,
+"nome": "Bragança Paulista",
+"uf": "SP",
+"lat": -22.9539,
+"lon": -46.5725
+},
+{
+"id": 5002308,
+"nome": "Brasilândia",
+"uf": "MS",
+"lat": -21.0791,
+"lon": -52.4524
+},
+{
+"id": 4103370,
+"nome": "Brasilândia do Sul",
+"uf": "PR",
+"lat": -24.182,
+"lon": -53.5477
+},
+{
+"id": 3507704,
+"nome": "Braúna",
+"uf": "SP",
+"lat": -21.5477,
+"lon": -50.3218
+},
+{
+"id": 3507753,
+"nome": "Brejo Alegre",
+"uf": "SP",
+"lat": -21.1899,
+"lon": -50.206
+},
+{
+"id": 3507803,
+"nome": "Brodowski",
+"uf": "SP",
+"lat": -21.0434,
+"lon": -47.6434
+},
+{
+"id": 3507902,
+"nome": "Brotas",
+"uf": "SP",
+"lat": -22.2572,
+"lon": -48.088
+},
+{
+"id": 3508009,
+"nome": "Buri",
+"uf": "SP",
+"lat": -23.7376,
+"lon": -48.606
+},
+{
+"id": 3508108,
+"nome": "Buritama",
+"uf": "SP",
+"lat": -21.0558,
+"lon": -50.2093
+},
+{
+"id": 3508207,
+"nome": "Buritizal",
+"uf": "SP",
+"lat": -20.2087,
+"lon": -47.6858
+},
+{
+"id": 3504800,
+"nome": "Bálsamo",
+"uf": "SP",
+"lat": -20.6971,
+"lon": -49.5475
+},
+{
+"id": 3508405,
+"nome": "Cabreúva",
+"uf": "SP",
+"lat": -23.2896,
+"lon": -47.0739
+},
+{
+"id": 3508306,
+"nome": "Cabrália Paulista",
+"uf": "SP",
+"lat": -22.4765,
+"lon": -49.3858
+},
+{
+"id": 3508702,
+"nome": "Caconde",
+"uf": "SP",
+"lat": -21.5445,
+"lon": -46.6375
+},
+{
+"id": 4103404,
+"nome": "Cafeara",
+"uf": "PR",
+"lat": -22.8117,
+"lon": -51.7082
+},
+{
+"id": 3508801,
+"nome": "Cafelândia",
+"uf": "SP",
+"lat": -21.7196,
+"lon": -49.5438
+},
+{
+"id": 4103479,
+"nome": "Cafezal do Sul",
+"uf": "PR",
+"lat": -23.9561,
+"lon": -53.5606
+},
+{
+"id": 3508900,
+"nome": "Caiabu",
+"uf": "SP",
+"lat": -21.9418,
+"lon": -51.215
+},
+{
+"id": 3509007,
+"nome": "Caieiras",
+"uf": "SP",
+"lat": -23.3838,
+"lon": -46.737
+},
+{
+"id": 3509106,
+"nome": "Caiuá",
+"uf": "SP",
+"lat": -21.8016,
+"lon": -51.9801
+},
+{
+"id": 3509205,
+"nome": "Cajamar",
+"uf": "SP",
+"lat": -23.349,
+"lon": -46.8831
+},
+{
+"id": 3509304,
+"nome": "Cajobi",
+"uf": "SP",
+"lat": -20.8769,
+"lon": -48.8469
+},
+{
+"id": 3509403,
+"nome": "Cajuru",
+"uf": "SP",
+"lat": -21.2822,
+"lon": -47.323
+},
+{
+"id": 4103503,
+"nome": "Califórnia",
+"uf": "PR",
+"lat": -23.6633,
+"lon": -51.3136
+},
+{
+"id": 4103602,
+"nome": "Cambará",
+"uf": "PR",
+"lat": -22.9922,
+"lon": -50.0813
+},
+{
+"id": 4103800,
+"nome": "Cambira",
+"uf": "PR",
+"lat": -23.6035,
+"lon": -51.5811
+},
+{
+"id": 4103701,
+"nome": "Cambé",
+"uf": "PR",
+"lat": -23.2102,
+"lon": -51.2789
+},
+{
+"id": 3509452,
+"nome": "Campina do Monte Alegre",
+"uf": "SP",
+"lat": -23.5904,
+"lon": -48.452
+},
+{
+"id": 3509502,
+"nome": "Campinas",
+"uf": "SP",
+"lat": -22.8982,
+"lon": -47.0479
+},
+{
+"id": 3111408,
+"nome": "Campo Florido",
+"uf": "MG",
+"lat": -19.7106,
+"lon": -48.6536
+},
+{
+"id": 3509601,
+"nome": "Campo Limpo Paulista",
+"uf": "SP",
+"lat": -23.2192,
+"lon": -46.758
+},
+{
+"id": 4104303,
+"nome": "Campo Mourão",
+"uf": "PR",
+"lat": -24.1069,
+"lon": -52.3846
+},
+{
+"id": 3509809,
+"nome": "Campos Novos Paulista",
+"uf": "SP",
+"lat": -22.6036,
+"lon": -50.0292
+},
+{
+"id": 3510153,
+"nome": "Canitar",
+"uf": "SP",
+"lat": -23.0102,
+"lon": -49.7871
+},
+{
+"id": 3510302,
+"nome": "Capela do Alto",
+"uf": "SP",
+"lat": -23.4771,
+"lon": -47.7273
+},
+{
+"id": 3112406,
+"nome": "Capetinga",
+"uf": "MG",
+"lat": -20.6477,
+"lon": -47.0499
+},
+{
+"id": 3510401,
+"nome": "Capivari",
+"uf": "SP",
+"lat": -22.977,
+"lon": -47.5045
+},
+{
+"id": 3510203,
+"nome": "Capão Bonito",
+"uf": "SP",
+"lat": -24.0653,
+"lon": -48.263
+},
+{
+"id": 3510609,
+"nome": "Carapicuíba",
+"uf": "SP",
+"lat": -23.5491,
+"lon": -46.8503
+},
+{
+"id": 3510708,
+"nome": "Cardoso",
+"uf": "SP",
+"lat": -20.078,
+"lon": -49.9363
+},
+{
+"id": 4104709,
+"nome": "Carlópolis",
+"uf": "PR",
+"lat": -23.4603,
+"lon": -49.7041
+},
+{
+"id": 3114550,
+"nome": "Carneirinho",
+"uf": "MG",
+"lat": -19.7729,
+"lon": -50.8409
+},
+{
+"id": 3510807,
+"nome": "Casa Branca",
+"uf": "SP",
+"lat": -21.801,
+"lon": -47.0967
+},
+{
+"id": 3511003,
+"nome": "Castilho",
+"uf": "SP",
+"lat": -20.9111,
+"lon": -51.5814
+},
+{
+"id": 3511102,
+"nome": "Catanduva",
+"uf": "SP",
+"lat": -21.1315,
+"lon": -48.9597
+},
+{
+"id": 3511201,
+"nome": "Catiguá",
+"uf": "SP",
+"lat": -21.0682,
+"lon": -49.0407
+},
+{
+"id": 3511300,
+"nome": "Cedral",
+"uf": "SP",
+"lat": -20.8997,
+"lon": -49.2418
+},
+{
+"id": 4105102,
+"nome": "Centenário do Sul",
+"uf": "PR",
+"lat": -22.8182,
+"lon": -51.5647
+},
+{
+"id": 3511409,
+"nome": "Cerqueira César",
+"uf": "SP",
+"lat": -23.0413,
+"lon": -49.1281
+},
+{
+"id": 3511508,
+"nome": "Cerquilho",
+"uf": "SP",
+"lat": -23.1828,
+"lon": -47.7634
+},
+{
+"id": 3511607,
+"nome": "Cesário Lange",
+"uf": "SP",
+"lat": -23.2224,
+"lon": -47.9
+},
+{
+"id": 3511706,
+"nome": "Charqueada",
+"uf": "SP",
+"lat": -22.5171,
+"lon": -47.7498
+},
+{
+"id": 3557204,
+"nome": "Chavantes",
+"uf": "SP",
+"lat": -23.0591,
+"lon": -49.7424
+},
+{
+"id": 4105508,
+"nome": "Cianorte",
+"uf": "PR",
+"lat": -23.7008,
+"lon": -52.6104
+},
+{
+"id": 4105607,
+"nome": "Cidade Gaúcha",
+"uf": "PR",
+"lat": -23.3851,
+"lon": -52.9479
+},
+{
+"id": 3116407,
+"nome": "Claraval",
+"uf": "MG",
+"lat": -20.3662,
+"lon": -47.2444
+},
+{
+"id": 3511904,
+"nome": "Clementina",
+"uf": "SP",
+"lat": -21.564,
+"lon": -50.4667
+},
+{
+"id": 3512001,
+"nome": "Colina",
+"uf": "SP",
+"lat": -20.7523,
+"lon": -48.5815
+},
+{
+"id": 4105904,
+"nome": "Colorado",
+"uf": "PR",
+"lat": -22.8291,
+"lon": -51.9811
+},
+{
+"id": 3512100,
+"nome": "Colômbia",
+"uf": "SP",
+"lat": -20.2744,
+"lon": -48.7111
+},
+{
+"id": 3116902,
+"nome": "Comendador Gomes",
+"uf": "MG",
+"lat": -19.6628,
+"lon": -49.0826
+},
+{
+"id": 3117306,
+"nome": "Conceição das Alagoas",
+"uf": "MG",
+"lat": -19.9796,
+"lon": -48.3508
+},
+{
+"id": 3512209,
+"nome": "Conchal",
+"uf": "SP",
+"lat": -22.3714,
+"lon": -47.1482
+},
+{
+"id": 3512308,
+"nome": "Conchas",
+"uf": "SP",
+"lat": -22.9659,
+"lon": -48.0449
+},
+{
+"id": 4106001,
+"nome": "Congonhinhas",
+"uf": "PR",
+"lat": -23.6253,
+"lon": -50.5174
+},
+{
+"id": 3118205,
+"nome": "Conquista",
+"uf": "MG",
+"lat": -19.8804,
+"lon": -47.623
+},
+{
+"id": 4106100,
+"nome": "Conselheiro Mairinck",
+"uf": "PR",
+"lat": -23.5937,
+"lon": -50.13
+},
+{
+"id": 3512407,
+"nome": "Cordeirópolis",
+"uf": "SP",
+"lat": -22.4749,
+"lon": -47.4184
+},
+{
+"id": 4106407,
+"nome": "Cornélio Procópio",
+"uf": "PR",
+"lat": -23.2055,
+"lon": -50.6102
+},
+{
+"id": 3512506,
+"nome": "Coroados",
+"uf": "SP",
+"lat": -21.3708,
+"lon": -50.3159
+},
+{
+"id": 3512605,
+"nome": "Coronel Macedo",
+"uf": "SP",
+"lat": -23.6269,
+"lon": -49.3008
+},
+{
+"id": 3512704,
+"nome": "Corumbataí",
+"uf": "SP",
+"lat": -22.2245,
+"lon": -47.6066
+},
+{
+"id": 4106555,
+"nome": "Corumbataí do Sul",
+"uf": "PR",
+"lat": -24.1194,
+"lon": -52.1591
+},
+{
+"id": 3512902,
+"nome": "Cosmorama",
+"uf": "SP",
+"lat": -20.423,
+"lon": -49.7637
+},
+{
+"id": 3512803,
+"nome": "Cosmópolis",
+"uf": "SP",
+"lat": -22.6595,
+"lon": -47.1812
+},
+{
+"id": 3513009,
+"nome": "Cotia",
+"uf": "SP",
+"lat": -23.6608,
+"lon": -46.9303
+},
+{
+"id": 3513108,
+"nome": "Cravinhos",
+"uf": "SP",
+"lat": -21.318,
+"lon": -47.735
+},
+{
+"id": 3513207,
+"nome": "Cristais Paulista",
+"uf": "SP",
+"lat": -20.3666,
+"lon": -47.3928
+},
+{
+"id": 4106605,
+"nome": "Cruzeiro do Oeste",
+"uf": "PR",
+"lat": -23.7623,
+"lon": -53.0881
+},
+{
+"id": 4106704,
+"nome": "Cruzeiro do Sul",
+"uf": "PR",
+"lat": -22.9803,
+"lon": -52.1541
+},
+{
+"id": 4106852,
+"nome": "Cruzmaltina",
+"uf": "PR",
+"lat": -24.0174,
+"lon": -51.4666
+},
+{
+"id": 3513306,
+"nome": "Cruzália",
+"uf": "SP",
+"lat": -22.7428,
+"lon": -50.7643
+},
+{
+"id": 4107009,
+"nome": "Curiúva",
+"uf": "PR",
+"lat": -24.0007,
+"lon": -50.4764
+},
+{
+"id": 3115102,
+"nome": "Cássia",
+"uf": "MG",
+"lat": -20.5473,
+"lon": -46.9265
+},
+{
+"id": 3510906,
+"nome": "Cássia dos Coqueiros",
+"uf": "SP",
+"lat": -21.2639,
+"lon": -47.1417
+},
+{
+"id": 3510005,
+"nome": "Cândido Mota",
+"uf": "SP",
+"lat": -22.8145,
+"lon": -50.4223
+},
+{
+"id": 3510104,
+"nome": "Cândido Rodrigues",
+"uf": "SP",
+"lat": -21.3419,
+"lon": -48.6333
+},
+{
+"id": 3121209,
+"nome": "Delfinópolis",
+"uf": "MG",
+"lat": -20.348,
+"lon": -46.7822
+},
+{
+"id": 3121258,
+"nome": "Delta",
+"uf": "MG",
+"lat": -19.936,
+"lon": -47.8025
+},
+{
+"id": 3513702,
+"nome": "Descalvado",
+"uf": "SP",
+"lat": -21.8957,
+"lon": -47.6489
+},
+{
+"id": 3513801,
+"nome": "Diadema",
+"uf": "SP",
+"lat": -23.7068,
+"lon": -46.6239
+},
+{
+"id": 4107108,
+"nome": "Diamante do Norte",
+"uf": "PR",
+"lat": -22.6375,
+"lon": -52.887
+},
+{
+"id": 3513850,
+"nome": "Dirce Reis",
+"uf": "SP",
+"lat": -20.4493,
+"lon": -50.6298
+},
+{
+"id": 3513900,
+"nome": "Divinolândia",
+"uf": "SP",
+"lat": -21.6629,
+"lon": -46.7106
+},
+{
+"id": 3514007,
+"nome": "Dobrada",
+"uf": "SP",
+"lat": -21.5104,
+"lon": -48.3662
+},
+{
+"id": 3514106,
+"nome": "Dois Córregos",
+"uf": "SP",
+"lat": -22.4328,
+"lon": -48.3357
+},
+{
+"id": 3514205,
+"nome": "Dolcinópolis",
+"uf": "SP",
+"lat": -20.1148,
+"lon": -50.54
+},
+{
+"id": 4107256,
+"nome": "Douradina",
+"uf": "PR",
+"lat": -23.3471,
+"lon": -53.2912
+},
+{
+"id": 3514304,
+"nome": "Dourado",
+"uf": "SP",
+"lat": -22.1096,
+"lon": -48.3395
+},
+{
+"id": 4107306,
+"nome": "Doutor Camargo",
+"uf": "PR",
+"lat": -23.5536,
+"lon": -52.1922
+},
+{
+"id": 3514403,
+"nome": "Dracena",
+"uf": "SP",
+"lat": -21.5329,
+"lon": -51.5836
+},
+{
+"id": 3514502,
+"nome": "Duartina",
+"uf": "SP",
+"lat": -22.3909,
+"lon": -49.4067
+},
+{
+"id": 3514601,
+"nome": "Dumont",
+"uf": "SP",
+"lat": -21.2453,
+"lon": -47.9929
+},
+{
+"id": 3514700,
+"nome": "Echaporã",
+"uf": "SP",
+"lat": -22.4435,
+"lon": -50.1994
+},
+{
+"id": 3514809,
+"nome": "Eldorado",
+"uf": "SP",
+"lat": -24.4981,
+"lon": -48.2477
+},
+{
+"id": 3514908,
+"nome": "Elias Fausto",
+"uf": "SP",
+"lat": -23.089,
+"lon": -47.3652
+},
+{
+"id": 3514924,
+"nome": "Elisiário",
+"uf": "SP",
+"lat": -21.1701,
+"lon": -49.0941
+},
+{
+"id": 3514957,
+"nome": "Embaúba",
+"uf": "SP",
+"lat": -20.9459,
+"lon": -48.849
+},
+{
+"id": 3515004,
+"nome": "Embu das Artes",
+"uf": "SP",
+"lat": -23.654,
+"lon": -46.8513
+},
+{
+"id": 3515103,
+"nome": "Embu-Guaçu",
+"uf": "SP",
+"lat": -23.8567,
+"lon": -46.8284
+},
+{
+"id": 3515129,
+"nome": "Emilianópolis",
+"uf": "SP",
+"lat": -21.7914,
+"lon": -51.4966
+},
+{
+"id": 4107504,
+"nome": "Engenheiro Beltrão",
+"uf": "PR",
+"lat": -23.7501,
+"lon": -52.241
+},
+{
+"id": 3515152,
+"nome": "Engenheiro Coelho",
+"uf": "SP",
+"lat": -22.4826,
+"lon": -47.1628
+},
+{
+"id": 4107520,
+"nome": "Esperança Nova",
+"uf": "PR",
+"lat": -23.7149,
+"lon": -53.8082
+},
+{
+"id": 3515186,
+"nome": "Espírito Santo do Pinhal",
+"uf": "SP",
+"lat": -22.1915,
+"lon": -46.7968
+},
+{
+"id": 3515194,
+"nome": "Espírito Santo do Turvo",
+"uf": "SP",
+"lat": -22.6604,
+"lon": -49.424
+},
+{
+"id": 3557303,
+"nome": "Estiva Gerbi",
+"uf": "SP",
+"lat": -22.233,
+"lon": -46.9331
+},
+{
+"id": 3515202,
+"nome": "Estrela d'Oeste",
+"uf": "SP",
+"lat": -20.2667,
+"lon": -50.4083
+},
+{
+"id": 3515301,
+"nome": "Estrela do Norte",
+"uf": "SP",
+"lat": -22.4671,
+"lon": -51.6599
+},
+{
+"id": 3515350,
+"nome": "Euclides da Cunha Paulista",
+"uf": "SP",
+"lat": -22.512,
+"lon": -52.5768
+},
+{
+"id": 4107553,
+"nome": "Farol",
+"uf": "PR",
+"lat": -24.1229,
+"lon": -52.6351
+},
+{
+"id": 3515400,
+"nome": "Fartura",
+"uf": "SP",
+"lat": -23.3914,
+"lon": -49.5157
+},
+{
+"id": 4107603,
+"nome": "Faxinal",
+"uf": "PR",
+"lat": -24.0033,
+"lon": -51.3103
+},
+{
+"id": 3515608,
+"nome": "Fernando Prestes",
+"uf": "SP",
+"lat": -21.3224,
+"lon": -48.6961
+},
+{
+"id": 3515509,
+"nome": "Fernandópolis",
+"uf": "SP",
+"lat": -20.2798,
+"lon": -50.2771
+},
+{
+"id": 3515657,
+"nome": "Fernão",
+"uf": "SP",
+"lat": -22.3649,
+"lon": -49.5304
+},
+{
+"id": 4107751,
+"nome": "Figueira",
+"uf": "PR",
+"lat": -23.8491,
+"lon": -50.4255
+},
+{
+"id": 3515806,
+"nome": "Flora Rica",
+"uf": "SP",
+"lat": -21.7014,
+"lon": -51.3743
+},
+{
+"id": 4107801,
+"nome": "Floraí",
+"uf": "PR",
+"lat": -23.3152,
+"lon": -52.3227
+},
+{
+"id": 3515905,
+"nome": "Floreal",
+"uf": "SP",
+"lat": -20.6421,
+"lon": -50.152
+},
+{
+"id": 4107900,
+"nome": "Floresta",
+"uf": "PR",
+"lat": -23.6077,
+"lon": -52.1006
+},
+{
+"id": 4108007,
+"nome": "Florestópolis",
+"uf": "PR",
+"lat": -22.8783,
+"lon": -51.4028
+},
+{
+"id": 3516101,
+"nome": "Florínea",
+"uf": "SP",
+"lat": -22.8725,
+"lon": -50.6836
+},
+{
+"id": 4108106,
+"nome": "Flórida",
+"uf": "PR",
+"lat": -23.101,
+"lon": -51.9616
+},
+{
+"id": 3516002,
+"nome": "Flórida Paulista",
+"uf": "SP",
+"lat": -21.5551,
+"lon": -51.1745
+},
+{
+"id": 4108205,
+"nome": "Formosa do Oeste",
+"uf": "PR",
+"lat": -24.2928,
+"lon": -53.3317
+},
+{
+"id": 3126307,
+"nome": "Fortaleza de Minas",
+"uf": "MG",
+"lat": -20.887,
+"lon": -46.7622
+},
+{
+"id": 3516200,
+"nome": "Franca",
+"uf": "SP",
+"lat": -20.5745,
+"lon": -47.3754
+},
+{
+"id": 4108320,
+"nome": "Francisco Alves",
+"uf": "PR",
+"lat": -24.1018,
+"lon": -53.874
+},
+{
+"id": 3516309,
+"nome": "Francisco Morato",
+"uf": "SP",
+"lat": -23.2707,
+"lon": -46.7319
+},
+{
+"id": 3516408,
+"nome": "Franco da Rocha",
+"uf": "SP",
+"lat": -23.3061,
+"lon": -46.738
+},
+{
+"id": 3127008,
+"nome": "Fronteira",
+"uf": "MG",
+"lat": -20.2285,
+"lon": -49.1826
+},
+{
+"id": 3127107,
+"nome": "Frutal",
+"uf": "MG",
+"lat": -20.0856,
+"lon": -48.9991
+},
+{
+"id": 4107702,
+"nome": "Fênix",
+"uf": "PR",
+"lat": -23.8872,
+"lon": -52.0274
+},
+{
+"id": 3516507,
+"nome": "Gabriel Monteiro",
+"uf": "SP",
+"lat": -21.4892,
+"lon": -50.571
+},
+{
+"id": 3516705,
+"nome": "Garça",
+"uf": "SP",
+"lat": -22.2322,
+"lon": -49.6974
+},
+{
+"id": 3516804,
+"nome": "Gastão Vidigal",
+"uf": "SP",
+"lat": -20.8062,
+"lon": -50.2053
+},
+{
+"id": 3516853,
+"nome": "Gavião Peixoto",
+"uf": "SP",
+"lat": -21.7941,
+"lon": -48.4626
+},
+{
+"id": 3516903,
+"nome": "General Salgado",
+"uf": "SP",
+"lat": -20.6341,
+"lon": -50.4239
+},
+{
+"id": 3517000,
+"nome": "Getulina",
+"uf": "SP",
+"lat": -21.7724,
+"lon": -50.0325
+},
+{
+"id": 3517109,
+"nome": "Glicério",
+"uf": "SP",
+"lat": -21.3131,
+"lon": -50.1974
+},
+{
+"id": 4108551,
+"nome": "Godoy Moreira",
+"uf": "PR",
+"lat": -24.1521,
+"lon": -51.8893
+},
+{
+"id": 4108601,
+"nome": "Goioerê",
+"uf": "PR",
+"lat": -24.1841,
+"lon": -53.0646
+},
+{
+"id": 4108700,
+"nome": "Grandes Rios",
+"uf": "PR",
+"lat": -24.1802,
+"lon": -51.4556
+},
+{
+"id": 3517307,
+"nome": "Guaimbê",
+"uf": "SP",
+"lat": -21.8671,
+"lon": -49.8646
+},
+{
+"id": 4108908,
+"nome": "Guairaçá",
+"uf": "PR",
+"lat": -22.9319,
+"lon": -52.7498
+},
+{
+"id": 3517208,
+"nome": "Guaiçara",
+"uf": "SP",
+"lat": -21.5688,
+"lon": -49.7706
+},
+{
+"id": 3517604,
+"nome": "Guapiara",
+"uf": "SP",
+"lat": -24.2159,
+"lon": -48.5575
+},
+{
+"id": 3517505,
+"nome": "Guapiaçu",
+"uf": "SP",
+"lat": -20.736,
+"lon": -49.1734
+},
+{
+"id": 4109005,
+"nome": "Guapirama",
+"uf": "PR",
+"lat": -23.4776,
+"lon": -50.071
+},
+{
+"id": 4109104,
+"nome": "Guaporema",
+"uf": "PR",
+"lat": -23.3189,
+"lon": -52.8378
+},
+{
+"id": 4109203,
+"nome": "Guaraci",
+"uf": "PR",
+"lat": -22.9615,
+"lon": -51.682
+},
+{
+"id": 3517901,
+"nome": "Guaraci",
+"uf": "SP",
+"lat": -20.3852,
+"lon": -48.9868
+},
+{
+"id": 3518008,
+"nome": "Guarani d'Oeste",
+"uf": "SP",
+"lat": -20.0637,
+"lon": -50.3479
+},
+{
+"id": 3518107,
+"nome": "Guarantã",
+"uf": "SP",
+"lat": -21.9123,
+"lon": -49.5715
+},
+{
+"id": 3128303,
+"nome": "Guaranésia",
+"uf": "MG",
+"lat": -21.2777,
+"lon": -46.8023
+},
+{
+"id": 3518206,
+"nome": "Guararapes",
+"uf": "SP",
+"lat": -21.3182,
+"lon": -50.7177
+},
+{
+"id": 3517802,
+"nome": "Guaraçaí",
+"uf": "SP",
+"lat": -21.0809,
+"lon": -51.2859
+},
+{
+"id": 3518503,
+"nome": "Guareí",
+"uf": "SP",
+"lat": -23.3673,
+"lon": -48.2182
+},
+{
+"id": 3518602,
+"nome": "Guariba",
+"uf": "SP",
+"lat": -21.3843,
+"lon": -48.2458
+},
+{
+"id": 3517703,
+"nome": "Guará",
+"uf": "SP",
+"lat": -20.4793,
+"lon": -47.7849
+},
+{
+"id": 3518859,
+"nome": "Guatapará",
+"uf": "SP",
+"lat": -21.4383,
+"lon": -47.9858
+},
+{
+"id": 3128709,
+"nome": "Guaxupé",
+"uf": "MG",
+"lat": -21.2848,
+"lon": -46.6854
+},
+{
+"id": 3517406,
+"nome": "Guaíra",
+"uf": "SP",
+"lat": -20.3076,
+"lon": -48.3769
+},
+{
+"id": 3518909,
+"nome": "Guzolândia",
+"uf": "SP",
+"lat": -20.6307,
+"lon": -50.7274
+},
+{
+"id": 3516606,
+"nome": "Gália",
+"uf": "SP",
+"lat": -22.3381,
+"lon": -49.5812
+},
+{
+"id": 3519006,
+"nome": "Herculândia",
+"uf": "SP",
+"lat": -21.9574,
+"lon": -50.3749
+},
+{
+"id": 3519055,
+"nome": "Holambra",
+"uf": "SP",
+"lat": -22.6155,
+"lon": -47.069
+},
+{
+"id": 3519071,
+"nome": "Hortolândia",
+"uf": "SP",
+"lat": -22.8823,
+"lon": -47.215
+},
+{
+"id": 3519105,
+"nome": "Iacanga",
+"uf": "SP",
+"lat": -21.8971,
+"lon": -49.0442
+},
+{
+"id": 3519204,
+"nome": "Iacri",
+"uf": "SP",
+"lat": -21.7954,
+"lon": -50.6371
+},
+{
+"id": 3519253,
+"nome": "Iaras",
+"uf": "SP",
+"lat": -22.8243,
+"lon": -49.1124
+},
+{
+"id": 4109708,
+"nome": "Ibaiti",
+"uf": "PR",
+"lat": -23.7773,
+"lon": -50.3021
+},
+{
+"id": 3519303,
+"nome": "Ibaté",
+"uf": "SP",
+"lat": -21.9224,
+"lon": -48.0168
+},
+{
+"id": 4109807,
+"nome": "Ibiporã",
+"uf": "PR",
+"lat": -23.2367,
+"lon": -51.0272
+},
+{
+"id": 3129707,
+"nome": "Ibiraci",
+"uf": "MG",
+"lat": -20.3924,
+"lon": -47.1286
+},
+{
+"id": 3519501,
+"nome": "Ibirarema",
+"uf": "SP",
+"lat": -22.7966,
+"lon": -50.0773
+},
+{
+"id": 3519402,
+"nome": "Ibirá",
+"uf": "SP",
+"lat": -21.0828,
+"lon": -49.2233
+},
+{
+"id": 3519600,
+"nome": "Ibitinga",
+"uf": "SP",
+"lat": -21.7919,
+"lon": -48.8387
+},
+{
+"id": 3129509,
+"nome": "Ibiá",
+"uf": "MG",
+"lat": -19.596,
+"lon": -46.556
+},
+{
+"id": 3519709,
+"nome": "Ibiúna",
+"uf": "SP",
+"lat": -23.7953,
+"lon": -47.2113
+},
+{
+"id": 4109906,
+"nome": "Icaraíma",
+"uf": "PR",
+"lat": -23.3462,
+"lon": -53.5785
+},
+{
+"id": 3519808,
+"nome": "Icém",
+"uf": "SP",
+"lat": -20.3596,
+"lon": -49.1901
+},
+{
+"id": 3519907,
+"nome": "Iepê",
+"uf": "SP",
+"lat": -22.6335,
+"lon": -51.0609
+},
+{
+"id": 3520103,
+"nome": "Igarapava",
+"uf": "SP",
+"lat": -20.0637,
+"lon": -47.6876
+},
+{
+"id": 3520004,
+"nome": "Igaraçu do Tietê",
+"uf": "SP",
+"lat": -22.5351,
+"lon": -48.596
+},
+{
+"id": 4110003,
+"nome": "Iguaraçu",
+"uf": "PR",
+"lat": -23.2333,
+"lon": -51.8426
+},
+{
+"id": 3520442,
+"nome": "Ilha Solteira",
+"uf": "SP",
+"lat": -20.489,
+"lon": -51.27
+},
+{
+"id": 4110078,
+"nome": "Imbaú",
+"uf": "PR",
+"lat": -24.4272,
+"lon": -50.7454
+},
+{
+"id": 4110300,
+"nome": "Inajá",
+"uf": "PR",
+"lat": -22.7051,
+"lon": -52.2142
+},
+{
+"id": 3520509,
+"nome": "Indaiatuba",
+"uf": "SP",
+"lat": -23.1161,
+"lon": -47.1874
+},
+{
+"id": 3520608,
+"nome": "Indiana",
+"uf": "SP",
+"lat": -22.1296,
+"lon": -51.2676
+},
+{
+"id": 4110409,
+"nome": "Indianópolis",
+"uf": "PR",
+"lat": -23.4925,
+"lon": -52.664
+},
+{
+"id": 3520707,
+"nome": "Indiaporã",
+"uf": "SP",
+"lat": -19.9528,
+"lon": -50.2554
+},
+{
+"id": 5004403,
+"nome": "Inocência",
+"uf": "MS",
+"lat": -19.6358,
+"lon": -52.0121
+},
+{
+"id": 3520806,
+"nome": "Inúbia Paulista",
+"uf": "SP",
+"lat": -21.7274,
+"lon": -50.9491
+},
+{
+"id": 3520905,
+"nome": "Ipaussu",
+"uf": "SP",
+"lat": -23.0631,
+"lon": -49.6067
+},
+{
+"id": 3521002,
+"nome": "Iperó",
+"uf": "SP",
+"lat": -23.403,
+"lon": -47.6374
+},
+{
+"id": 3521101,
+"nome": "Ipeúna",
+"uf": "SP",
+"lat": -22.4421,
+"lon": -47.7164
+},
+{
+"id": 3521150,
+"nome": "Ipiguá",
+"uf": "SP",
+"lat": -20.6561,
+"lon": -49.4101
+},
+{
+"id": 3521200,
+"nome": "Iporanga",
+"uf": "SP",
+"lat": -24.4948,
+"lon": -48.552
+},
+{
+"id": 4110607,
+"nome": "Iporã",
+"uf": "PR",
+"lat": -24.0378,
+"lon": -53.7482
+},
+{
+"id": 3521309,
+"nome": "Ipuã",
+"uf": "SP",
+"lat": -20.4112,
+"lon": -48.0729
+},
+{
+"id": 4110656,
+"nome": "Iracema do Oeste",
+"uf": "PR",
+"lat": -24.4352,
+"lon": -53.351
+},
+{
+"id": 3521408,
+"nome": "Iracemápolis",
+"uf": "SP",
+"lat": -22.5956,
+"lon": -47.522
+},
+{
+"id": 3521606,
+"nome": "Irapuru",
+"uf": "SP",
+"lat": -21.4831,
+"lon": -51.346
+},
+{
+"id": 3521507,
+"nome": "Irapuã",
+"uf": "SP",
+"lat": -21.2594,
+"lon": -49.3997
+},
+{
+"id": 4110805,
+"nome": "Iretama",
+"uf": "PR",
+"lat": -24.3423,
+"lon": -52.0983
+},
+{
+"id": 3521705,
+"nome": "Itaberá",
+"uf": "SP",
+"lat": -23.8591,
+"lon": -49.1636
+},
+{
+"id": 4110904,
+"nome": "Itaguajé",
+"uf": "PR",
+"lat": -22.6492,
+"lon": -51.9779
+},
+{
+"id": 3521903,
+"nome": "Itajobi",
+"uf": "SP",
+"lat": -21.3547,
+"lon": -49.0564
+},
+{
+"id": 3522000,
+"nome": "Itaju",
+"uf": "SP",
+"lat": -21.9527,
+"lon": -48.801
+},
+{
+"id": 4111001,
+"nome": "Itambaracá",
+"uf": "PR",
+"lat": -22.9802,
+"lon": -50.414
+},
+{
+"id": 4111100,
+"nome": "Itambé",
+"uf": "PR",
+"lat": -23.7041,
+"lon": -52.0026
+},
+{
+"id": 3132909,
+"nome": "Itamogi",
+"uf": "MG",
+"lat": -21.0759,
+"lon": -47.0469
+},
+{
+"id": 3522109,
+"nome": "Itanhaém",
+"uf": "SP",
+"lat": -24.0929,
+"lon": -46.8405
+},
+{
+"id": 3133402,
+"nome": "Itapagipe",
+"uf": "MG",
+"lat": -19.7876,
+"lon": -49.4234
+},
+{
+"id": 3522208,
+"nome": "Itapecerica da Serra",
+"uf": "SP",
+"lat": -23.7316,
+"lon": -46.851
+},
+{
+"id": 3522307,
+"nome": "Itapetininga",
+"uf": "SP",
+"lat": -23.6392,
+"lon": -48.0923
+},
+{
+"id": 3522406,
+"nome": "Itapeva",
+"uf": "SP",
+"lat": -23.9325,
+"lon": -48.843
+},
+{
+"id": 3522505,
+"nome": "Itapevi",
+"uf": "SP",
+"lat": -23.5448,
+"lon": -46.9641
+},
+{
+"id": 3522604,
+"nome": "Itapira",
+"uf": "SP",
+"lat": -22.4471,
+"lon": -46.7665
+},
+{
+"id": 3522802,
+"nome": "Itaporanga",
+"uf": "SP",
+"lat": -23.6698,
+"lon": -49.4691
+},
+{
+"id": 3523008,
+"nome": "Itapura",
+"uf": "SP",
+"lat": -20.6048,
+"lon": -51.4496
+},
+{
+"id": 3522901,
+"nome": "Itapuí",
+"uf": "SP",
+"lat": -22.2548,
+"lon": -48.7127
+},
+{
+"id": 3523206,
+"nome": "Itararé",
+"uf": "SP",
+"lat": -24.0751,
+"lon": -49.3206
+},
+{
+"id": 3523305,
+"nome": "Itariri",
+"uf": "SP",
+"lat": -24.2812,
+"lon": -47.1245
+},
+{
+"id": 3523404,
+"nome": "Itatiba",
+"uf": "SP",
+"lat": -23.0163,
+"lon": -46.8235
+},
+{
+"id": 3523503,
+"nome": "Itatinga",
+"uf": "SP",
+"lat": -23.1442,
+"lon": -48.6366
+},
+{
+"id": 3521804,
+"nome": "Itaí",
+"uf": "SP",
+"lat": -23.4866,
+"lon": -49.0688
+},
+{
+"id": 3133758,
+"nome": "Itaú de Minas",
+"uf": "MG",
+"lat": -20.7389,
+"lon": -46.7745
+},
+{
+"id": 4111308,
+"nome": "Itaúna do Sul",
+"uf": "PR",
+"lat": -22.7202,
+"lon": -52.9008
+},
+{
+"id": 3523602,
+"nome": "Itirapina",
+"uf": "SP",
+"lat": -22.3166,
+"lon": -47.8264
+},
+{
+"id": 3523701,
+"nome": "Itirapuã",
+"uf": "SP",
+"lat": -20.6459,
+"lon": -47.1597
+},
+{
+"id": 3523800,
+"nome": "Itobi",
+"uf": "SP",
+"lat": -21.7547,
+"lon": -46.9212
+},
+{
+"id": 3523909,
+"nome": "Itu",
+"uf": "SP",
+"lat": -23.2944,
+"lon": -47.2618
+},
+{
+"id": 3524006,
+"nome": "Itupeva",
+"uf": "SP",
+"lat": -23.1442,
+"lon": -47.0607
+},
+{
+"id": 3134400,
+"nome": "Iturama",
+"uf": "MG",
+"lat": -19.7091,
+"lon": -50.3802
+},
+{
+"id": 3524105,
+"nome": "Ituverava",
+"uf": "SP",
+"lat": -20.3413,
+"lon": -47.8038
+},
+{
+"id": 3522703,
+"nome": "Itápolis",
+"uf": "SP",
+"lat": -21.5589,
+"lon": -48.8048
+},
+{
+"id": 4111506,
+"nome": "Ivaiporã",
+"uf": "PR",
+"lat": -24.2943,
+"lon": -51.6286
+},
+{
+"id": 4111605,
+"nome": "Ivatuba",
+"uf": "PR",
+"lat": -23.5898,
+"lon": -52.1743
+},
+{
+"id": 4111555,
+"nome": "Ivaté",
+"uf": "PR",
+"lat": -23.3692,
+"lon": -53.4239
+},
+{
+"id": 5004700,
+"nome": "Ivinhema",
+"uf": "MS",
+"lat": -22.3668,
+"lon": -53.7918
+},
+{
+"id": 3524204,
+"nome": "Jaborandi",
+"uf": "SP",
+"lat": -20.6361,
+"lon": -48.4139
+},
+{
+"id": 4111704,
+"nome": "Jaboti",
+"uf": "PR",
+"lat": -23.7231,
+"lon": -50.073
+},
+{
+"id": 3524303,
+"nome": "Jaboticabal",
+"uf": "SP",
+"lat": -21.2273,
+"lon": -48.2908
+},
+{
+"id": 4111803,
+"nome": "Jacarezinho",
+"uf": "PR",
+"lat": -23.1392,
+"lon": -49.944
+},
+{
+"id": 3524501,
+"nome": "Jaci",
+"uf": "SP",
+"lat": -20.945,
+"lon": -49.5838
+},
+{
+"id": 3134905,
+"nome": "Jacutinga",
+"uf": "MG",
+"lat": -22.2877,
+"lon": -46.5817
+},
+{
+"id": 3134806,
+"nome": "Jacuí",
+"uf": "MG",
+"lat": -21.0168,
+"lon": -46.7445
+},
+{
+"id": 4111902,
+"nome": "Jaguapitã",
+"uf": "PR",
+"lat": -23.0687,
+"lon": -51.5519
+},
+{
+"id": 4112009,
+"nome": "Jaguariaíva",
+"uf": "PR",
+"lat": -24.3284,
+"lon": -49.6999
+},
+{
+"id": 3524709,
+"nome": "Jaguariúna",
+"uf": "SP",
+"lat": -22.6898,
+"lon": -47.0126
+},
+{
+"id": 3524808,
+"nome": "Jales",
+"uf": "SP",
+"lat": -20.2768,
+"lon": -50.5512
+},
+{
+"id": 4112108,
+"nome": "Jandaia do Sul",
+"uf": "PR",
+"lat": -23.631,
+"lon": -51.6874
+},
+{
+"id": 3525003,
+"nome": "Jandira",
+"uf": "SP",
+"lat": -23.5399,
+"lon": -46.9014
+},
+{
+"id": 4112207,
+"nome": "Janiópolis",
+"uf": "PR",
+"lat": -24.1436,
+"lon": -52.81
+},
+{
+"id": 4112306,
+"nome": "Japira",
+"uf": "PR",
+"lat": -23.6885,
+"lon": -50.1787
+},
+{
+"id": 4112405,
+"nome": "Japurá",
+"uf": "PR",
+"lat": -23.4513,
+"lon": -52.5481
+},
+{
+"id": 4112504,
+"nome": "Jardim Alegre",
+"uf": "PR",
+"lat": -24.2164,
+"lon": -51.7669
+},
+{
+"id": 4112603,
+"nome": "Jardim Olinda",
+"uf": "PR",
+"lat": -22.5758,
+"lon": -52.062
+},
+{
+"id": 3525102,
+"nome": "Jardinópolis",
+"uf": "SP",
+"lat": -20.9845,
+"lon": -47.8313
+},
+{
+"id": 3525201,
+"nome": "Jarinu",
+"uf": "SP",
+"lat": -23.1207,
+"lon": -46.7225
+},
+{
+"id": 4112702,
+"nome": "Jataizinho",
+"uf": "PR",
+"lat": -23.2379,
+"lon": -50.9315
+},
+{
+"id": 5005103,
+"nome": "Jateí",
+"uf": "MS",
+"lat": -22.7403,
+"lon": -53.8766
+},
+{
+"id": 3525300,
+"nome": "Jaú",
+"uf": "SP",
+"lat": -22.2984,
+"lon": -48.5403
+},
+{
+"id": 3525409,
+"nome": "Jeriquara",
+"uf": "SP",
+"lat": -20.3362,
+"lon": -47.5832
+},
+{
+"id": 4112751,
+"nome": "Jesuítas",
+"uf": "PR",
+"lat": -24.4134,
+"lon": -53.4177
+},
+{
+"id": 4112801,
+"nome": "Joaquim Távora",
+"uf": "PR",
+"lat": -23.4669,
+"lon": -49.9156
+},
+{
+"id": 3525706,
+"nome": "José Bonifácio",
+"uf": "SP",
+"lat": -21.098,
+"lon": -49.767
+},
+{
+"id": 3525607,
+"nome": "João Ramalho",
+"uf": "SP",
+"lat": -22.2696,
+"lon": -50.7922
+},
+{
+"id": 3525854,
+"nome": "Jumirim",
+"uf": "SP",
+"lat": -23.0959,
+"lon": -47.7905
+},
+{
+"id": 3525904,
+"nome": "Jundiaí",
+"uf": "SP",
+"lat": -23.2026,
+"lon": -46.8936
+},
+{
+"id": 4112900,
+"nome": "Jundiaí do Sul",
+"uf": "PR",
+"lat": -23.445,
+"lon": -50.2174
+},
+{
+"id": 3526001,
+"nome": "Junqueirópolis",
+"uf": "SP",
+"lat": -21.4531,
+"lon": -51.4387
+},
+{
+"id": 3526209,
+"nome": "Juquitiba",
+"uf": "SP",
+"lat": -23.9601,
+"lon": -47.0086
+},
+{
+"id": 3526100,
+"nome": "Juquiá",
+"uf": "SP",
+"lat": -24.1956,
+"lon": -47.6238
+},
+{
+"id": 4112959,
+"nome": "Juranda",
+"uf": "PR",
+"lat": -24.3907,
+"lon": -52.8351
+},
+{
+"id": 3136900,
+"nome": "Juruaia",
+"uf": "MG",
+"lat": -21.2286,
+"lon": -46.5315
+},
+{
+"id": 4113007,
+"nome": "Jussara",
+"uf": "PR",
+"lat": -23.6248,
+"lon": -52.44
+},
+{
+"id": 3525805,
+"nome": "Júlio Mesquita",
+"uf": "SP",
+"lat": -21.9729,
+"lon": -49.7985
+},
+{
+"id": 4113106,
+"nome": "Kaloré",
+"uf": "PR",
+"lat": -23.8643,
+"lon": -51.6878
+},
+{
+"id": 3526407,
+"nome": "Laranjal Paulista",
+"uf": "SP",
+"lat": -23.0071,
+"lon": -47.8485
+},
+{
+"id": 3526506,
+"nome": "Lavínia",
+"uf": "SP",
+"lat": -21.1586,
+"lon": -51.0353
+},
+{
+"id": 3526704,
+"nome": "Leme",
+"uf": "SP",
+"lat": -22.1797,
+"lon": -47.3473
+},
+{
+"id": 3526803,
+"nome": "Lençóis Paulista",
+"uf": "SP",
+"lat": -22.6631,
+"lon": -48.807
+},
+{
+"id": 4113403,
+"nome": "Leópolis",
+"uf": "PR",
+"lat": -23.0287,
+"lon": -50.7292
+},
+{
+"id": 4113429,
+"nome": "Lidianópolis",
+"uf": "PR",
+"lat": -24.0832,
+"lon": -51.6356
+},
+{
+"id": 3526902,
+"nome": "Limeira",
+"uf": "SP",
+"lat": -22.6079,
+"lon": -47.3614
+},
+{
+"id": 3527009,
+"nome": "Lindóia",
+"uf": "SP",
+"lat": -22.5085,
+"lon": -46.6616
+},
+{
+"id": 3527108,
+"nome": "Lins",
+"uf": "SP",
+"lat": -21.6688,
+"lon": -49.698
+},
+{
+"id": 4113502,
+"nome": "Loanda",
+"uf": "PR",
+"lat": -22.9399,
+"lon": -53.0483
+},
+{
+"id": 4113601,
+"nome": "Lobato",
+"uf": "PR",
+"lat": -22.9833,
+"lon": -51.9924
+},
+{
+"id": 4113700,
+"nome": "Londrina",
+"uf": "PR",
+"lat": -23.4796,
+"lon": -51.1231
+},
+{
+"id": 3527256,
+"nome": "Lourdes",
+"uf": "SP",
+"lat": -20.9517,
+"lon": -50.2335
+},
+{
+"id": 3527306,
+"nome": "Louveira",
+"uf": "SP",
+"lat": -23.0903,
+"lon": -46.9451
+},
+{
+"id": 3527504,
+"nome": "Lucianópolis",
+"uf": "SP",
+"lat": -22.4741,
+"lon": -49.5566
+},
+{
+"id": 3527405,
+"nome": "Lucélia",
+"uf": "SP",
+"lat": -21.6405,
+"lon": -50.999
+},
+{
+"id": 4113734,
+"nome": "Luiziana",
+"uf": "PR",
+"lat": -24.3171,
+"lon": -52.2974
+},
+{
+"id": 3527702,
+"nome": "Luiziânia",
+"uf": "SP",
+"lat": -21.6701,
+"lon": -50.3441
+},
+{
+"id": 4113759,
+"nome": "Lunardelli",
+"uf": "PR",
+"lat": -24.0972,
+"lon": -51.7794
+},
+{
+"id": 4113809,
+"nome": "Lupionópolis",
+"uf": "PR",
+"lat": -22.7469,
+"lon": -51.6793
+},
+{
+"id": 3527801,
+"nome": "Lupércio",
+"uf": "SP",
+"lat": -22.4158,
+"lon": -49.799
+},
+{
+"id": 3527900,
+"nome": "Lutécia",
+"uf": "SP",
+"lat": -22.3315,
+"lon": -50.3891
+},
+{
+"id": 3527603,
+"nome": "Luís Antônio",
+"uf": "SP",
+"lat": -21.5764,
+"lon": -47.7859
+},
+{
+"id": 3528007,
+"nome": "Macatuba",
+"uf": "SP",
+"lat": -22.4799,
+"lon": -48.7217
+},
+{
+"id": 3528106,
+"nome": "Macaubal",
+"uf": "SP",
+"lat": -20.8447,
+"lon": -49.9712
+},
+{
+"id": 3528205,
+"nome": "Macedônia",
+"uf": "SP",
+"lat": -20.105,
+"lon": -50.1906
+},
+{
+"id": 3528304,
+"nome": "Magda",
+"uf": "SP",
+"lat": -20.5961,
+"lon": -50.2279
+},
+{
+"id": 3528403,
+"nome": "Mairinque",
+"uf": "SP",
+"lat": -23.5281,
+"lon": -47.2304
+},
+{
+"id": 3528502,
+"nome": "Mairiporã",
+"uf": "SP",
+"lat": -23.3201,
+"lon": -46.5595
+},
+{
+"id": 4114005,
+"nome": "Mamborê",
+"uf": "PR",
+"lat": -24.3831,
+"lon": -52.603
+},
+{
+"id": 4114203,
+"nome": "Mandaguari",
+"uf": "PR",
+"lat": -23.504,
+"lon": -51.7164
+},
+{
+"id": 4114104,
+"nome": "Mandaguaçu",
+"uf": "PR",
+"lat": -23.2697,
+"lon": -52.0612
+},
+{
+"id": 3528601,
+"nome": "Manduri",
+"uf": "SP",
+"lat": -23.0336,
+"lon": -49.3006
+},
+{
+"id": 4114500,
+"nome": "Manoel Ribas",
+"uf": "PR",
+"lat": -24.4996,
+"lon": -51.601
+},
+{
+"id": 3528700,
+"nome": "Marabá Paulista",
+"uf": "SP",
+"lat": -22.1383,
+"lon": -52.0782
+},
+{
+"id": 3528809,
+"nome": "Maracaí",
+"uf": "SP",
+"lat": -22.651,
+"lon": -50.7357
+},
+{
+"id": 3528858,
+"nome": "Marapoama",
+"uf": "SP",
+"lat": -21.254,
+"lon": -49.1464
+},
+{
+"id": 4114708,
+"nome": "Maria Helena",
+"uf": "PR",
+"lat": -23.5662,
+"lon": -53.2461
+},
+{
+"id": 4114807,
+"nome": "Marialva",
+"uf": "PR",
+"lat": -23.5208,
+"lon": -51.8798
+},
+{
+"id": 4115002,
+"nome": "Marilena",
+"uf": "PR",
+"lat": -22.7374,
+"lon": -53.0688
+},
+{
+"id": 4115101,
+"nome": "Mariluz",
+"uf": "PR",
+"lat": -24.0597,
+"lon": -53.2221
+},
+{
+"id": 4114906,
+"nome": "Marilândia do Sul",
+"uf": "PR",
+"lat": -23.7637,
+"lon": -51.2825
+},
+{
+"id": 4115200,
+"nome": "Maringá",
+"uf": "PR",
+"lat": -23.4011,
+"lon": -51.9709
+},
+{
+"id": 3529104,
+"nome": "Marinópolis",
+"uf": "SP",
+"lat": -20.4688,
+"lon": -50.8405
+},
+{
+"id": 4115358,
+"nome": "Maripá",
+"uf": "PR",
+"lat": -24.47,
+"lon": -53.8142
+},
+{
+"id": 3528908,
+"nome": "Mariápolis",
+"uf": "SP",
+"lat": -21.7939,
+"lon": -51.1752
+},
+{
+"id": 3529203,
+"nome": "Martinópolis",
+"uf": "SP",
+"lat": -22.1467,
+"lon": -51.122
+},
+{
+"id": 4115507,
+"nome": "Marumbi",
+"uf": "PR",
+"lat": -23.7649,
+"lon": -51.6537
+},
+{
+"id": 3529005,
+"nome": "Marília",
+"uf": "SP",
+"lat": -22.1796,
+"lon": -49.9855
+},
+{
+"id": 3529302,
+"nome": "Matão",
+"uf": "SP",
+"lat": -21.6098,
+"lon": -48.4223
+},
+{
+"id": 4115754,
+"nome": "Mauá da Serra",
+"uf": "PR",
+"lat": -23.912,
+"lon": -51.1771
+},
+{
+"id": 3529500,
+"nome": "Mendonça",
+"uf": "SP",
+"lat": -21.1946,
+"lon": -49.5555
+},
+{
+"id": 3529609,
+"nome": "Meridiano",
+"uf": "SP",
+"lat": -20.3897,
+"lon": -50.1865
+},
+{
+"id": 3529658,
+"nome": "Mesópolis",
+"uf": "SP",
+"lat": -19.9678,
+"lon": -50.6305
+},
+{
+"id": 3529708,
+"nome": "Miguelópolis",
+"uf": "SP",
+"lat": -20.1679,
+"lon": -48.1484
+},
+{
+"id": 3529807,
+"nome": "Mineiros do Tietê",
+"uf": "SP",
+"lat": -22.4624,
+"lon": -48.4437
+},
+{
+"id": 3530003,
+"nome": "Mira Estrela",
+"uf": "SP",
+"lat": -19.9544,
+"lon": -50.1345
+},
+{
+"id": 3529906,
+"nome": "Miracatu",
+"uf": "SP",
+"lat": -24.1609,
+"lon": -47.3621
+},
+{
+"id": 4115903,
+"nome": "Mirador",
+"uf": "PR",
+"lat": -23.2222,
+"lon": -52.7678
+},
+{
+"id": 3530102,
+"nome": "Mirandópolis",
+"uf": "SP",
+"lat": -21.1031,
+"lon": -51.1453
+},
+{
+"id": 3530201,
+"nome": "Mirante do Paranapanema",
+"uf": "SP",
+"lat": -22.3204,
+"lon": -51.95
+},
+{
+"id": 4116000,
+"nome": "Miraselva",
+"uf": "PR",
+"lat": -22.9766,
+"lon": -51.4751
+},
+{
+"id": 3530300,
+"nome": "Mirassol",
+"uf": "SP",
+"lat": -20.8077,
+"lon": -49.501
+},
+{
+"id": 3530409,
+"nome": "Mirassolândia",
+"uf": "SP",
+"lat": -20.5914,
+"lon": -49.488
+},
+{
+"id": 3530508,
+"nome": "Mococa",
+"uf": "SP",
+"lat": -21.4405,
+"lon": -47.0116
+},
+{
+"id": 3530706,
+"nome": "Mogi Guaçu",
+"uf": "SP",
+"lat": -22.2339,
+"lon": -46.9971
+},
+{
+"id": 3530805,
+"nome": "Mogi Mirim",
+"uf": "SP",
+"lat": -22.4561,
+"lon": -46.9902
+},
+{
+"id": 3530904,
+"nome": "Mombuca",
+"uf": "SP",
+"lat": -22.9313,
+"lon": -47.5826
+},
+{
+"id": 3531100,
+"nome": "Mongaguá",
+"uf": "SP",
+"lat": -24.0775,
+"lon": -46.6669
+},
+{
+"id": 3531209,
+"nome": "Monte Alegre do Sul",
+"uf": "SP",
+"lat": -22.7015,
+"lon": -46.676
+},
+{
+"id": 3531308,
+"nome": "Monte Alto",
+"uf": "SP",
+"lat": -21.2492,
+"lon": -48.5524
+},
+{
+"id": 3531407,
+"nome": "Monte Aprazível",
+"uf": "SP",
+"lat": -20.7517,
+"lon": -49.8014
+},
+{
+"id": 3531506,
+"nome": "Monte Azul Paulista",
+"uf": "SP",
+"lat": -20.8985,
+"lon": -48.6856
+},
+{
+"id": 3531605,
+"nome": "Monte Castelo",
+"uf": "SP",
+"lat": -21.2549,
+"lon": -51.5746
+},
+{
+"id": 3531803,
+"nome": "Monte Mor",
+"uf": "SP",
+"lat": -22.9364,
+"lon": -47.2901
+},
+{
+"id": 3143203,
+"nome": "Monte Santo de Minas",
+"uf": "MG",
+"lat": -21.1813,
+"lon": -46.9422
+},
+{
+"id": 3143401,
+"nome": "Monte Sião",
+"uf": "MG",
+"lat": -22.4166,
+"lon": -46.5462
+},
+{
+"id": 3531001,
+"nome": "Monções",
+"uf": "SP",
+"lat": -20.8656,
+"lon": -50.0925
+},
+{
+"id": 4116109,
+"nome": "Moreira Sales",
+"uf": "PR",
+"lat": -24.0301,
+"lon": -53.003
+},
+{
+"id": 3531902,
+"nome": "Morro Agudo",
+"uf": "SP",
+"lat": -20.6875,
+"lon": -48.1818
+},
+{
+"id": 3532009,
+"nome": "Morungaba",
+"uf": "SP",
+"lat": -22.8766,
+"lon": -46.7866
+},
+{
+"id": 3532058,
+"nome": "Motuca",
+"uf": "SP",
+"lat": -21.5199,
+"lon": -48.1738
+},
+{
+"id": 4116307,
+"nome": "Munhoz de Melo",
+"uf": "PR",
+"lat": -23.1508,
+"lon": -51.7451
+},
+{
+"id": 3532108,
+"nome": "Murutinga do Sul",
+"uf": "SP",
+"lat": -20.9999,
+"lon": -51.3074
+},
+{
+"id": 3144102,
+"nome": "Muzambinho",
+"uf": "MG",
+"lat": -21.3675,
+"lon": -46.5322
+},
+{
+"id": 3532157,
+"nome": "Nantes",
+"uf": "SP",
+"lat": -22.6017,
+"lon": -51.2171
+},
+{
+"id": 3532207,
+"nome": "Narandiba",
+"uf": "SP",
+"lat": -22.538,
+"lon": -51.5193
+},
+{
+"id": 3532504,
+"nome": "Neves Paulista",
+"uf": "SP",
+"lat": -20.8466,
+"lon": -49.6402
+},
+{
+"id": 3532603,
+"nome": "Nhandeara",
+"uf": "SP",
+"lat": -20.6755,
+"lon": -50.0368
+},
+{
+"id": 3532702,
+"nome": "Nipoã",
+"uf": "SP",
+"lat": -20.8852,
+"lon": -49.7729
+},
+{
+"id": 4116406,
+"nome": "Nossa Senhora das Graças",
+"uf": "PR",
+"lat": -22.9085,
+"lon": -51.798
+},
+{
+"id": 3532801,
+"nome": "Nova Aliança",
+"uf": "SP",
+"lat": -21.0549,
+"lon": -49.5089
+},
+{
+"id": 4116505,
+"nome": "Nova Aliança do Ivaí",
+"uf": "PR",
+"lat": -23.1637,
+"lon": -52.6229
+},
+{
+"id": 4116604,
+"nome": "Nova América da Colina",
+"uf": "PR",
+"lat": -23.3468,
+"lon": -50.7114
+},
+{
+"id": 5006200,
+"nome": "Nova Andradina",
+"uf": "MS",
+"lat": -21.9163,
+"lon": -53.4568
+},
+{
+"id": 3532827,
+"nome": "Nova Campina",
+"uf": "SP",
+"lat": -24.1898,
+"lon": -48.9682
+},
+{
+"id": 3532843,
+"nome": "Nova Canaã Paulista",
+"uf": "SP",
+"lat": -20.3739,
+"lon": -50.9165
+},
+{
+"id": 3532868,
+"nome": "Nova Castilho",
+"uf": "SP",
+"lat": -20.7783,
+"lon": -50.3485
+},
+{
+"id": 4116901,
+"nome": "Nova Esperança",
+"uf": "PR",
+"lat": -23.1784,
+"lon": -52.2546
+},
+{
+"id": 3532900,
+"nome": "Nova Europa",
+"uf": "SP",
+"lat": -21.7776,
+"lon": -48.5548
+},
+{
+"id": 4117008,
+"nome": "Nova Fátima",
+"uf": "PR",
+"lat": -23.4029,
+"lon": -50.5426
+},
+{
+"id": 3533007,
+"nome": "Nova Granada",
+"uf": "SP",
+"lat": -20.4584,
+"lon": -49.3264
+},
+{
+"id": 3533106,
+"nome": "Nova Guataporanga",
+"uf": "SP",
+"lat": -21.3175,
+"lon": -51.65
+},
+{
+"id": 3533205,
+"nome": "Nova Independência",
+"uf": "SP",
+"lat": -21.1434,
+"lon": -51.5162
+},
+{
+"id": 4117107,
+"nome": "Nova Londrina",
+"uf": "PR",
+"lat": -22.7646,
+"lon": -52.9629
+},
+{
+"id": 3533304,
+"nome": "Nova Luzitânia",
+"uf": "SP",
+"lat": -20.8698,
+"lon": -50.2451
+},
+{
+"id": 3533403,
+"nome": "Nova Odessa",
+"uf": "SP",
+"lat": -22.789,
+"lon": -47.2925
+},
+{
+"id": 4117206,
+"nome": "Nova Olímpia",
+"uf": "PR",
+"lat": -23.4374,
+"lon": -53.0729
+},
+{
+"id": 4117214,
+"nome": "Nova Santa Bárbara",
+"uf": "PR",
+"lat": -23.5854,
+"lon": -50.738
+},
+{
+"id": 4117222,
+"nome": "Nova Santa Rosa",
+"uf": "PR",
+"lat": -24.445,
+"lon": -53.9746
+},
+{
+"id": 4117271,
+"nome": "Nova Tebas",
+"uf": "PR",
+"lat": -24.435,
+"lon": -51.9497
+},
+{
+"id": 3533254,
+"nome": "Novais",
+"uf": "SP",
+"lat": -20.9866,
+"lon": -48.9181
+},
+{
+"id": 3533502,
+"nome": "Novo Horizonte",
+"uf": "SP",
+"lat": -21.4688,
+"lon": -49.2853
+},
+{
+"id": 5006259,
+"nome": "Novo Horizonte do Sul",
+"uf": "MS",
+"lat": -22.5958,
+"lon": -53.7562
+},
+{
+"id": 4117297,
+"nome": "Novo Itacolomi",
+"uf": "PR",
+"lat": -23.7784,
+"lon": -51.541
+},
+{
+"id": 3533601,
+"nome": "Nuporanga",
+"uf": "SP",
+"lat": -20.7081,
+"lon": -47.7375
+},
+{
+"id": 3533700,
+"nome": "Ocauçu",
+"uf": "SP",
+"lat": -22.4555,
+"lon": -49.9624
+},
+{
+"id": 3533908,
+"nome": "Olímpia",
+"uf": "SP",
+"lat": -20.699,
+"lon": -48.9382
+},
+{
+"id": 3534005,
+"nome": "Onda Verde",
+"uf": "SP",
+"lat": -20.6197,
+"lon": -49.2691
+},
+{
+"id": 3534104,
+"nome": "Oriente",
+"uf": "SP",
+"lat": -22.1483,
+"lon": -50.0959
+},
+{
+"id": 3534203,
+"nome": "Orindiúva",
+"uf": "SP",
+"lat": -20.2043,
+"lon": -49.3687
+},
+{
+"id": 3534302,
+"nome": "Orlândia",
+"uf": "SP",
+"lat": -20.6831,
+"lon": -47.886
+},
+{
+"id": 4117305,
+"nome": "Ortigueira",
+"uf": "PR",
+"lat": -24.1212,
+"lon": -50.9688
+},
+{
+"id": 3534401,
+"nome": "Osasco",
+"uf": "SP",
+"lat": -23.5489,
+"lon": -46.796
+},
+{
+"id": 3534500,
+"nome": "Oscar Bressane",
+"uf": "SP",
+"lat": -22.2835,
+"lon": -50.2545
+},
+{
+"id": 3534609,
+"nome": "Osvaldo Cruz",
+"uf": "SP",
+"lat": -21.7185,
+"lon": -50.8635
+},
+{
+"id": 3534708,
+"nome": "Ourinhos",
+"uf": "SP",
+"lat": -22.9621,
+"lon": -49.8623
+},
+{
+"id": 4117404,
+"nome": "Ourizona",
+"uf": "PR",
+"lat": -23.4537,
+"lon": -52.222
+},
+{
+"id": 3534807,
+"nome": "Ouro Verde",
+"uf": "SP",
+"lat": -21.4888,
+"lon": -51.7478
+},
+{
+"id": 3534757,
+"nome": "Ouroeste",
+"uf": "SP",
+"lat": -19.9385,
+"lon": -50.4012
+},
+{
+"id": 3534906,
+"nome": "Pacaembu",
+"uf": "SP",
+"lat": -21.496,
+"lon": -51.2767
+},
+{
+"id": 4117503,
+"nome": "Paiçandu",
+"uf": "PR",
+"lat": -23.4731,
+"lon": -52.1212
+},
+{
+"id": 3535002,
+"nome": "Palestina",
+"uf": "SP",
+"lat": -20.3085,
+"lon": -49.493
+},
+{
+"id": 3535101,
+"nome": "Palmares Paulista",
+"uf": "SP",
+"lat": -21.1093,
+"lon": -48.831
+},
+{
+"id": 3535200,
+"nome": "Palmeira d'Oeste",
+"uf": "SP",
+"lat": -20.4296,
+"lon": -50.7631
+},
+{
+"id": 3535309,
+"nome": "Palmital",
+"uf": "SP",
+"lat": -22.8416,
+"lon": -50.2471
+},
+{
+"id": 4117909,
+"nome": "Palotina",
+"uf": "PR",
+"lat": -24.2748,
+"lon": -53.7879
+},
+{
+"id": 3535408,
+"nome": "Panorama",
+"uf": "SP",
+"lat": -21.4738,
+"lon": -51.8601
+},
+{
+"id": 3535507,
+"nome": "Paraguaçu Paulista",
+"uf": "SP",
+"lat": -22.4644,
+"lon": -50.6416
+},
+{
+"id": 4118105,
+"nome": "Paranacity",
+"uf": "PR",
+"lat": -22.8352,
+"lon": -52.1377
+},
+{
+"id": 3535804,
+"nome": "Paranapanema",
+"uf": "SP",
+"lat": -23.4594,
+"lon": -48.7718
+},
+{
+"id": 4118303,
+"nome": "Paranapoema",
+"uf": "PR",
+"lat": -22.6566,
+"lon": -52.0805
+},
+{
+"id": 3535903,
+"nome": "Paranapuã",
+"uf": "SP",
+"lat": -20.0573,
+"lon": -50.5865
+},
+{
+"id": 4118402,
+"nome": "Paranavaí",
+"uf": "PR",
+"lat": -22.9347,
+"lon": -52.5293
+},
+{
+"id": 5006309,
+"nome": "Paranaíba",
+"uf": "MS",
+"lat": -19.5262,
+"lon": -51.3837
+},
+{
+"id": 3536000,
+"nome": "Parapuã",
+"uf": "SP",
+"lat": -21.84,
+"lon": -50.8203
+},
+{
+"id": 3535705,
+"nome": "Paraíso",
+"uf": "SP",
+"lat": -21.0113,
+"lon": -48.7783
+},
+{
+"id": 4118006,
+"nome": "Paraíso do Norte",
+"uf": "PR",
+"lat": -23.2668,
+"lon": -52.6388
+},
+{
+"id": 3536109,
+"nome": "Pardinho",
+"uf": "SP",
+"lat": -23.1211,
+"lon": -48.4038
+},
+{
+"id": 3536257,
+"nome": "Parisi",
+"uf": "SP",
+"lat": -20.2767,
+"lon": -50.0349
+},
+{
+"id": 3147907,
+"nome": "Passos",
+"uf": "MG",
+"lat": -20.7295,
+"lon": -46.6356
+},
+{
+"id": 3536307,
+"nome": "Patrocínio Paulista",
+"uf": "SP",
+"lat": -20.6966,
+"lon": -47.2571
+},
+{
+"id": 3536406,
+"nome": "Paulicéia",
+"uf": "SP",
+"lat": -21.2081,
+"lon": -51.8017
+},
+{
+"id": 3536570,
+"nome": "Paulistânia",
+"uf": "SP",
+"lat": -22.5647,
+"lon": -49.3114
+},
+{
+"id": 3536604,
+"nome": "Paulo de Faria",
+"uf": "SP",
+"lat": -20.0674,
+"lon": -49.443
+},
+{
+"id": 3536505,
+"nome": "Paulínia",
+"uf": "SP",
+"lat": -22.7418,
+"lon": -47.1402
+},
+{
+"id": 4118808,
+"nome": "Peabiru",
+"uf": "PR",
+"lat": -23.9444,
+"lon": -52.3335
+},
+{
+"id": 3536703,
+"nome": "Pederneiras",
+"uf": "SP",
+"lat": -22.2968,
+"lon": -48.8598
+},
+{
+"id": 3536901,
+"nome": "Pedranópolis",
+"uf": "SP",
+"lat": -20.2033,
+"lon": -50.1095
+},
+{
+"id": 3537008,
+"nome": "Pedregulho",
+"uf": "SP",
+"lat": -20.1934,
+"lon": -47.4478
+},
+{
+"id": 3537107,
+"nome": "Pedreira",
+"uf": "SP",
+"lat": -22.7545,
+"lon": -46.8991
+},
+{
+"id": 3537156,
+"nome": "Pedrinhas Paulista",
+"uf": "SP",
+"lat": -22.8079,
+"lon": -50.8046
+},
+{
+"id": 3537206,
+"nome": "Pedro de Toledo",
+"uf": "SP",
+"lat": -24.1802,
+"lon": -47.1725
+},
+{
+"id": 3537305,
+"nome": "Penápolis",
+"uf": "SP",
+"lat": -21.4142,
+"lon": -50.1125
+},
+{
+"id": 3537404,
+"nome": "Pereira Barreto",
+"uf": "SP",
+"lat": -20.6825,
+"lon": -51.1001
+},
+{
+"id": 3537503,
+"nome": "Pereiras",
+"uf": "SP",
+"lat": -23.1201,
+"lon": -47.9941
+},
+{
+"id": 4118857,
+"nome": "Perobal",
+"uf": "PR",
+"lat": -23.9341,
+"lon": -53.3707
+},
+{
+"id": 3537602,
+"nome": "Peruíbe",
+"uf": "SP",
+"lat": -24.2782,
+"lon": -47.0101
+},
+{
+"id": 3537701,
+"nome": "Piacatu",
+"uf": "SP",
+"lat": -21.5778,
+"lon": -50.6458
+},
+{
+"id": 3537800,
+"nome": "Piedade",
+"uf": "SP",
+"lat": -23.7958,
+"lon": -47.4597
+},
+{
+"id": 3537909,
+"nome": "Pilar do Sul",
+"uf": "SP",
+"lat": -23.8551,
+"lon": -47.7377
+},
+{
+"id": 3538105,
+"nome": "Pindorama",
+"uf": "SP",
+"lat": -21.2024,
+"lon": -48.9142
+},
+{
+"id": 3538204,
+"nome": "Pinhalzinho",
+"uf": "SP",
+"lat": -22.7846,
+"lon": -46.5785
+},
+{
+"id": 4119202,
+"nome": "Pinhalão",
+"uf": "PR",
+"lat": -23.8924,
+"lon": -50.0681
+},
+{
+"id": 3538303,
+"nome": "Piquerobi",
+"uf": "SP",
+"lat": -21.8459,
+"lon": -51.741
+},
+{
+"id": 3538709,
+"nome": "Piracicaba",
+"uf": "SP",
+"lat": -22.726,
+"lon": -47.7915
+},
+{
+"id": 3538808,
+"nome": "Piraju",
+"uf": "SP",
+"lat": -23.2061,
+"lon": -49.3899
+},
+{
+"id": 3150703,
+"nome": "Pirajuba",
+"uf": "MG",
+"lat": -19.9408,
+"lon": -48.6739
+},
+{
+"id": 3538907,
+"nome": "Pirajuí",
+"uf": "SP",
+"lat": -21.9138,
+"lon": -49.3754
+},
+{
+"id": 3539004,
+"nome": "Pirangi",
+"uf": "SP",
+"lat": -21.0807,
+"lon": -48.6693
+},
+{
+"id": 3539103,
+"nome": "Pirapora do Bom Jesus",
+"uf": "SP",
+"lat": -23.3771,
+"lon": -46.9786
+},
+{
+"id": 3539202,
+"nome": "Pirapozinho",
+"uf": "SP",
+"lat": -22.453,
+"lon": -51.6043
+},
+{
+"id": 3539301,
+"nome": "Pirassununga",
+"uf": "SP",
+"lat": -22.0051,
+"lon": -47.3987
+},
+{
+"id": 3539400,
+"nome": "Piratininga",
+"uf": "SP",
+"lat": -22.4096,
+"lon": -49.1921
+},
+{
+"id": 4119400,
+"nome": "Piraí do Sul",
+"uf": "PR",
+"lat": -24.4734,
+"lon": -49.9443
+},
+{
+"id": 4119657,
+"nome": "Pitangueiras",
+"uf": "PR",
+"lat": -23.2093,
+"lon": -51.5776
+},
+{
+"id": 3539509,
+"nome": "Pitangueiras",
+"uf": "SP",
+"lat": -21.0185,
+"lon": -48.2562
+},
+{
+"id": 4119707,
+"nome": "Planaltina do Paraná",
+"uf": "PR",
+"lat": -23.0823,
+"lon": -52.921
+},
+{
+"id": 3539608,
+"nome": "Planalto",
+"uf": "SP",
+"lat": -20.9946,
+"lon": -49.9425
+},
+{
+"id": 3151602,
+"nome": "Planura",
+"uf": "MG",
+"lat": -20.0668,
+"lon": -48.6539
+},
+{
+"id": 3539707,
+"nome": "Platina",
+"uf": "SP",
+"lat": -22.6229,
+"lon": -50.218
+},
+{
+"id": 3539905,
+"nome": "Poloni",
+"uf": "SP",
+"lat": -20.7507,
+"lon": -49.8448
+},
+{
+"id": 3540002,
+"nome": "Pompéia",
+"uf": "SP",
+"lat": -22.0428,
+"lon": -50.1975
+},
+{
+"id": 3540101,
+"nome": "Pongaí",
+"uf": "SP",
+"lat": -21.7233,
+"lon": -49.3585
+},
+{
+"id": 3540200,
+"nome": "Pontal",
+"uf": "SP",
+"lat": -20.9637,
+"lon": -48.0543
+},
+{
+"id": 3540259,
+"nome": "Pontalinda",
+"uf": "SP",
+"lat": -20.4457,
+"lon": -50.516
+},
+{
+"id": 3540309,
+"nome": "Pontes Gestal",
+"uf": "SP",
+"lat": -20.1747,
+"lon": -49.762
+},
+{
+"id": 3540408,
+"nome": "Populina",
+"uf": "SP",
+"lat": -19.8902,
+"lon": -50.5119
+},
+{
+"id": 3540507,
+"nome": "Porangaba",
+"uf": "SP",
+"lat": -23.1827,
+"lon": -48.1205
+},
+{
+"id": 4120002,
+"nome": "Porecatu",
+"uf": "PR",
+"lat": -22.7445,
+"lon": -51.4104
+},
+{
+"id": 3540606,
+"nome": "Porto Feliz",
+"uf": "SP",
+"lat": -23.2321,
+"lon": -47.5105
+},
+{
+"id": 3540705,
+"nome": "Porto Ferreira",
+"uf": "SP",
+"lat": -21.8404,
+"lon": -47.4431
+},
+{
+"id": 4120200,
+"nome": "Porto Rico",
+"uf": "PR",
+"lat": -22.8481,
+"lon": -53.3044
+},
+{
+"id": 3540804,
+"nome": "Potirendaba",
+"uf": "SP",
+"lat": -21.0922,
+"lon": -49.398
+},
+{
+"id": 3151800,
+"nome": "Poços de Caldas",
+"uf": "MG",
+"lat": -21.8082,
+"lon": -46.5466
+},
+{
+"id": 3540853,
+"nome": "Pracinha",
+"uf": "SP",
+"lat": -21.8399,
+"lon": -51.0703
+},
+{
+"id": 4120333,
+"nome": "Prado Ferreira",
+"uf": "PR",
+"lat": -23.0138,
+"lon": -51.3971
+},
+{
+"id": 3540903,
+"nome": "Pradópolis",
+"uf": "SP",
+"lat": -21.3367,
+"lon": -48.0899
+},
+{
+"id": 3152907,
+"nome": "Pratápolis",
+"uf": "MG",
+"lat": -20.7796,
+"lon": -46.8486
+},
+{
+"id": 3541059,
+"nome": "Pratânia",
+"uf": "SP",
+"lat": -22.8226,
+"lon": -48.7035
+},
+{
+"id": 3541109,
+"nome": "Presidente Alves",
+"uf": "SP",
+"lat": -22.1154,
+"lon": -49.4144
+},
+{
+"id": 3541208,
+"nome": "Presidente Bernardes",
+"uf": "SP",
+"lat": -22.111,
+"lon": -51.6299
+},
+{
+"id": 4120408,
+"nome": "Presidente Castelo Branco",
+"uf": "PR",
+"lat": -23.2632,
+"lon": -52.1606
+},
+{
+"id": 3541307,
+"nome": "Presidente Epitácio",
+"uf": "SP",
+"lat": -21.8615,
+"lon": -52.1563
+},
+{
+"id": 3541406,
+"nome": "Presidente Prudente",
+"uf": "SP",
+"lat": -21.9992,
+"lon": -51.3489
+},
+{
+"id": 3541505,
+"nome": "Presidente Venceslau",
+"uf": "SP",
+"lat": -21.7775,
+"lon": -51.8416
+},
+{
+"id": 4120507,
+"nome": "Primeiro de Maio",
+"uf": "PR",
+"lat": -22.8635,
+"lon": -51.0727
+},
+{
+"id": 3541604,
+"nome": "Promissão",
+"uf": "SP",
+"lat": -21.5036,
+"lon": -49.8653
+},
+{
+"id": 4118907,
+"nome": "Pérola",
+"uf": "PR",
+"lat": -23.82,
+"lon": -53.7103
+},
+{
+"id": 3541653,
+"nome": "Quadra",
+"uf": "SP",
+"lat": -23.3025,
+"lon": -48.0373
+},
+{
+"id": 4120655,
+"nome": "Quarto Centenário",
+"uf": "PR",
+"lat": -24.3085,
+"lon": -53.1591
+},
+{
+"id": 4120705,
+"nome": "Quatiguá",
+"uf": "PR",
+"lat": -23.561,
+"lon": -49.9516
+},
+{
+"id": 3541703,
+"nome": "Quatá",
+"uf": "SP",
+"lat": -22.2265,
+"lon": -50.6693
+},
+{
+"id": 3541802,
+"nome": "Queiroz",
+"uf": "SP",
+"lat": -21.8031,
+"lon": -50.2407
+},
+{
+"id": 4121000,
+"nome": "Querência do Norte",
+"uf": "PR",
+"lat": -23.0591,
+"lon": -53.5265
+},
+{
+"id": 4121109,
+"nome": "Quinta do Sol",
+"uf": "PR",
+"lat": -23.8261,
+"lon": -52.1299
+},
+{
+"id": 3542008,
+"nome": "Quintana",
+"uf": "SP",
+"lat": -22.0735,
+"lon": -50.3491
+},
+{
+"id": 3542107,
+"nome": "Rafard",
+"uf": "SP",
+"lat": -23.0422,
+"lon": -47.5836
+},
+{
+"id": 3542206,
+"nome": "Rancharia",
+"uf": "SP",
+"lat": -22.3452,
+"lon": -50.9194
+},
+{
+"id": 4121307,
+"nome": "Rancho Alegre",
+"uf": "PR",
+"lat": -23.0729,
+"lon": -50.9241
+},
+{
+"id": 4121356,
+"nome": "Rancho Alegre D'Oeste",
+"uf": "PR",
+"lat": -24.2357,
+"lon": -52.9278
+},
+{
+"id": 3542404,
+"nome": "Regente Feijó",
+"uf": "SP",
+"lat": -22.2433,
+"lon": -51.303
+},
+{
+"id": 3542503,
+"nome": "Reginópolis",
+"uf": "SP",
+"lat": -21.8594,
+"lon": -49.1761
+},
+{
+"id": 3542701,
+"nome": "Restinga",
+"uf": "SP",
+"lat": -20.6505,
+"lon": -47.4903
+},
+{
+"id": 5007109,
+"nome": "Ribas do Rio Pardo",
+"uf": "MS",
+"lat": -20.699,
+"lon": -53.5502
+},
+{
+"id": 3542909,
+"nome": "Ribeirão Bonito",
+"uf": "SP",
+"lat": -22.0467,
+"lon": -48.2029
+},
+{
+"id": 3543006,
+"nome": "Ribeirão Branco",
+"uf": "SP",
+"lat": -24.2508,
+"lon": -48.7997
+},
+{
+"id": 4121802,
+"nome": "Ribeirão Claro",
+"uf": "PR",
+"lat": -23.2601,
+"lon": -49.7696
+},
+{
+"id": 3543105,
+"nome": "Ribeirão Corrente",
+"uf": "SP",
+"lat": -20.4562,
+"lon": -47.5703
+},
+{
+"id": 3543253,
+"nome": "Ribeirão Grande",
+"uf": "SP",
+"lat": -24.1928,
+"lon": -48.3682
+},
+{
+"id": 3543402,
+"nome": "Ribeirão Preto",
+"uf": "SP",
+"lat": -21.2012,
+"lon": -47.8182
+},
+{
+"id": 4121901,
+"nome": "Ribeirão do Pinhal",
+"uf": "PR",
+"lat": -23.4163,
+"lon": -50.3987
+},
+{
+"id": 3543204,
+"nome": "Ribeirão do Sul",
+"uf": "SP",
+"lat": -22.7552,
+"lon": -49.9304
+},
+{
+"id": 3543238,
+"nome": "Ribeirão dos Índios",
+"uf": "SP",
+"lat": -21.778,
+"lon": -51.5867
+},
+{
+"id": 3543600,
+"nome": "Rifaina",
+"uf": "SP",
+"lat": -20.0605,
+"lon": -47.4425
+},
+{
+"id": 3543709,
+"nome": "Rincão",
+"uf": "SP",
+"lat": -21.5939,
+"lon": -48.0367
+},
+{
+"id": 3543808,
+"nome": "Rinópolis",
+"uf": "SP",
+"lat": -21.6845,
+"lon": -50.7111
+},
+{
+"id": 4122107,
+"nome": "Rio Bom",
+"uf": "PR",
+"lat": -23.8076,
+"lon": -51.4319
+},
+{
+"id": 4122172,
+"nome": "Rio Branco do Ivaí",
+"uf": "PR",
+"lat": -24.3515,
+"lon": -51.3476
+},
+{
+"id": 3543907,
+"nome": "Rio Claro",
+"uf": "SP",
+"lat": -22.3856,
+"lon": -47.604
+},
+{
+"id": 3544004,
+"nome": "Rio das Pedras",
+"uf": "SP",
+"lat": -22.853,
+"lon": -47.5915
+},
+{
+"id": 3544202,
+"nome": "Riolândia",
+"uf": "SP",
+"lat": -20.0381,
+"lon": -49.7281
+},
+{
+"id": 3543501,
+"nome": "Riversul",
+"uf": "SP",
+"lat": -23.8471,
+"lon": -49.4452
+},
+{
+"id": 4122404,
+"nome": "Rolândia",
+"uf": "PR",
+"lat": -23.2838,
+"lon": -51.4198
+},
+{
+"id": 4122602,
+"nome": "Rondon",
+"uf": "PR",
+"lat": -23.4653,
+"lon": -52.8276
+},
+{
+"id": 3544251,
+"nome": "Rosana",
+"uf": "SP",
+"lat": -22.5162,
+"lon": -52.8631
+},
+{
+"id": 4122651,
+"nome": "Rosário do Ivaí",
+"uf": "PR",
+"lat": -24.3141,
+"lon": -51.2103
+},
+{
+"id": 3544509,
+"nome": "Rubinéia",
+"uf": "SP",
+"lat": -20.271,
+"lon": -51.0112
+},
+{
+"id": 3544400,
+"nome": "Rubiácea",
+"uf": "SP",
+"lat": -21.3582,
+"lon": -50.7938
+},
+{
+"id": 3544608,
+"nome": "Sabino",
+"uf": "SP",
+"lat": -21.4633,
+"lon": -49.5833
+},
+{
+"id": 4122701,
+"nome": "Sabáudia",
+"uf": "PR",
+"lat": -23.3529,
+"lon": -51.5861
+},
+{
+"id": 3156908,
+"nome": "Sacramento",
+"uf": "MG",
+"lat": -19.9093,
+"lon": -47.2483
+},
+{
+"id": 3544707,
+"nome": "Sagres",
+"uf": "SP",
+"lat": -21.8618,
+"lon": -51.0099
+},
+{
+"id": 3544806,
+"nome": "Sales",
+"uf": "SP",
+"lat": -21.3662,
+"lon": -49.5052
+},
+{
+"id": 3544905,
+"nome": "Sales Oliveira",
+"uf": "SP",
+"lat": -20.8407,
+"lon": -47.8457
+},
+{
+"id": 3545100,
+"nome": "Salmourão",
+"uf": "SP",
+"lat": -21.577,
+"lon": -50.8707
+},
+{
+"id": 3545159,
+"nome": "Saltinho",
+"uf": "SP",
+"lat": -22.8739,
+"lon": -47.7347
+},
+{
+"id": 3545209,
+"nome": "Salto",
+"uf": "SP",
+"lat": -23.1795,
+"lon": -47.2988
+},
+{
+"id": 3545407,
+"nome": "Salto Grande",
+"uf": "SP",
+"lat": -22.8911,
+"lon": -49.9615
+},
+{
+"id": 3545308,
+"nome": "Salto de Pirapora",
+"uf": "SP",
+"lat": -23.649,
+"lon": -47.5801
+},
+{
+"id": 4122909,
+"nome": "Salto do Itararé",
+"uf": "PR",
+"lat": -23.616,
+"lon": -49.6677
+},
+{
+"id": 3545506,
+"nome": "Sandovalina",
+"uf": "SP",
+"lat": -22.4673,
+"lon": -51.853
+},
+{
+"id": 3545605,
+"nome": "Santa Adélia",
+"uf": "SP",
+"lat": -21.3231,
+"lon": -48.8425
+},
+{
+"id": 3545704,
+"nome": "Santa Albertina",
+"uf": "SP",
+"lat": -20.0189,
+"lon": -50.7459
+},
+{
+"id": 4123105,
+"nome": "Santa Amélia",
+"uf": "PR",
+"lat": -23.2577,
+"lon": -50.3984
+},
+{
+"id": 3545803,
+"nome": "Santa Bárbara d'Oeste",
+"uf": "SP",
+"lat": -22.806,
+"lon": -47.4198
+},
+{
+"id": 4123204,
+"nome": "Santa Cecília do Pavão",
+"uf": "PR",
+"lat": -23.5417,
+"lon": -50.7995
+},
+{
+"id": 3546108,
+"nome": "Santa Clara d'Oeste",
+"uf": "SP",
+"lat": -20.0643,
+"lon": -50.9165
+},
+{
+"id": 3546207,
+"nome": "Santa Cruz da Conceição",
+"uf": "SP",
+"lat": -22.1221,
+"lon": -47.4774
+},
+{
+"id": 3546256,
+"nome": "Santa Cruz da Esperança",
+"uf": "SP",
+"lat": -21.2596,
+"lon": -47.456
+},
+{
+"id": 3546306,
+"nome": "Santa Cruz das Palmeiras",
+"uf": "SP",
+"lat": -21.8652,
+"lon": -47.2523
+},
+{
+"id": 4123303,
+"nome": "Santa Cruz de Monte Castelo",
+"uf": "PR",
+"lat": -23.0987,
+"lon": -53.3557
+},
+{
+"id": 3546405,
+"nome": "Santa Cruz do Rio Pardo",
+"uf": "SP",
+"lat": -22.8055,
+"lon": -49.5677
+},
+{
+"id": 3546504,
+"nome": "Santa Ernestina",
+"uf": "SP",
+"lat": -21.4521,
+"lon": -48.3557
+},
+{
+"id": 4123402,
+"nome": "Santa Fé",
+"uf": "PR",
+"lat": -23.0613,
+"lon": -51.8406
+},
+{
+"id": 3546603,
+"nome": "Santa Fé do Sul",
+"uf": "SP",
+"lat": -20.2585,
+"lon": -50.9507
+},
+{
+"id": 3546702,
+"nome": "Santa Gertrudes",
+"uf": "SP",
+"lat": -22.4643,
+"lon": -47.5096
+},
+{
+"id": 4123600,
+"nome": "Santa Inês",
+"uf": "PR",
+"lat": -22.7164,
+"lon": -51.8954
+},
+{
+"id": 4123709,
+"nome": "Santa Isabel do Ivaí",
+"uf": "PR",
+"lat": -23.1269,
+"lon": -53.2405
+},
+{
+"id": 3546900,
+"nome": "Santa Lúcia",
+"uf": "SP",
+"lat": -21.6775,
+"lon": -48.0526
+},
+{
+"id": 3547007,
+"nome": "Santa Maria da Serra",
+"uf": "SP",
+"lat": -22.5704,
+"lon": -48.1647
+},
+{
+"id": 4123907,
+"nome": "Santa Mariana",
+"uf": "PR",
+"lat": -23.0341,
+"lon": -50.546
+},
+{
+"id": 3547106,
+"nome": "Santa Mercedes",
+"uf": "SP",
+"lat": -21.3032,
+"lon": -51.7396
+},
+{
+"id": 4123956,
+"nome": "Santa Mônica",
+"uf": "PR",
+"lat": -23.1705,
+"lon": -53.1288
+},
+{
+"id": 3547403,
+"nome": "Santa Rita d'Oeste",
+"uf": "SP",
+"lat": -20.0783,
+"lon": -50.8167
+},
+{
+"id": 5007554,
+"nome": "Santa Rita do Pardo",
+"uf": "MS",
+"lat": -21.3223,
+"lon": -52.7063
+},
+{
+"id": 3547502,
+"nome": "Santa Rita do Passa Quatro",
+"uf": "SP",
+"lat": -21.6968,
+"lon": -47.4968
+},
+{
+"id": 3547601,
+"nome": "Santa Rosa de Viterbo",
+"uf": "SP",
+"lat": -21.5028,
+"lon": -47.3512
+},
+{
+"id": 3547650,
+"nome": "Santa Salete",
+"uf": "SP",
+"lat": -20.2655,
+"lon": -50.7281
+},
+{
+"id": 3547205,
+"nome": "Santana da Ponte Pensa",
+"uf": "SP",
+"lat": -20.2529,
+"lon": -50.7984
+},
+{
+"id": 3547304,
+"nome": "Santana de Parnaíba",
+"uf": "SP",
+"lat": -23.4572,
+"lon": -46.9095
+},
+{
+"id": 4124004,
+"nome": "Santana do Itararé",
+"uf": "PR",
+"lat": -23.7511,
+"lon": -49.6337
+},
+{
+"id": 3547700,
+"nome": "Santo Anastácio",
+"uf": "SP",
+"lat": -22.0482,
+"lon": -51.7321
+},
+{
+"id": 3547908,
+"nome": "Santo Antônio da Alegria",
+"uf": "SP",
+"lat": -21.0861,
+"lon": -47.1908
+},
+{
+"id": 4124103,
+"nome": "Santo Antônio da Platina",
+"uf": "PR",
+"lat": -23.293,
+"lon": -50.1022
+},
+{
+"id": 3548005,
+"nome": "Santo Antônio de Posse",
+"uf": "SP",
+"lat": -22.6155,
+"lon": -46.9474
+},
+{
+"id": 3548054,
+"nome": "Santo Antônio do Aracanguá",
+"uf": "SP",
+"lat": -20.8638,
+"lon": -50.5593
+},
+{
+"id": 4124202,
+"nome": "Santo Antônio do Caiuá",
+"uf": "PR",
+"lat": -22.7008,
+"lon": -52.3585
+},
+{
+"id": 3548104,
+"nome": "Santo Antônio do Jardim",
+"uf": "SP",
+"lat": -22.1251,
+"lon": -46.6889
+},
+{
+"id": 4124301,
+"nome": "Santo Antônio do Paraíso",
+"uf": "PR",
+"lat": -23.5869,
+"lon": -50.6322
+},
+{
+"id": 3548302,
+"nome": "Santo Expedito",
+"uf": "SP",
+"lat": -21.8284,
+"lon": -51.3872
+},
+{
+"id": 4124509,
+"nome": "Santo Inácio",
+"uf": "PR",
+"lat": -22.7233,
+"lon": -51.794
+},
+{
+"id": 3548401,
+"nome": "Santópolis do Aguapeí",
+"uf": "SP",
+"lat": -21.6598,
+"lon": -50.5286
+},
+{
+"id": 4126207,
+"nome": "Sapopema",
+"uf": "PR",
+"lat": -23.8738,
+"lon": -50.6078
+},
+{
+"id": 4126256,
+"nome": "Sarandi",
+"uf": "PR",
+"lat": -23.472,
+"lon": -51.8723
+},
+{
+"id": 3551108,
+"nome": "Sarapuí",
+"uf": "SP",
+"lat": -23.6557,
+"lon": -47.781
+},
+{
+"id": 3551207,
+"nome": "Sarutaiá",
+"uf": "SP",
+"lat": -23.249,
+"lon": -49.4897
+},
+{
+"id": 3551306,
+"nome": "Sebastianópolis do Sul",
+"uf": "SP",
+"lat": -20.6262,
+"lon": -49.9193
+},
+{
+"id": 5007802,
+"nome": "Selvíria",
+"uf": "MS",
+"lat": -20.3026,
+"lon": -51.7768
+},
+{
+"id": 4126306,
+"nome": "Sengés",
+"uf": "PR",
+"lat": -24.2702,
+"lon": -49.4539
+},
+{
+"id": 3551405,
+"nome": "Serra Azul",
+"uf": "SP",
+"lat": -21.3133,
+"lon": -47.5574
+},
+{
+"id": 3551603,
+"nome": "Serra Negra",
+"uf": "SP",
+"lat": -22.5906,
+"lon": -46.6968
+},
+{
+"id": 3551504,
+"nome": "Serrana",
+"uf": "SP",
+"lat": -21.2012,
+"lon": -47.6138
+},
+{
+"id": 4126405,
+"nome": "Sertaneja",
+"uf": "PR",
+"lat": -22.9429,
+"lon": -50.8845
+},
+{
+"id": 4126504,
+"nome": "Sertanópolis",
+"uf": "PR",
+"lat": -23.0636,
+"lon": -51.0409
+},
+{
+"id": 3551702,
+"nome": "Sertãozinho",
+"uf": "SP",
+"lat": -21.1226,
+"lon": -48.0073
+},
+{
+"id": 3551801,
+"nome": "Sete Barras",
+"uf": "SP",
+"lat": -24.2867,
+"lon": -47.9564
+},
+{
+"id": 3551900,
+"nome": "Severínia",
+"uf": "SP",
+"lat": -20.7872,
+"lon": -48.793
+},
+{
+"id": 4126603,
+"nome": "Siqueira Campos",
+"uf": "PR",
+"lat": -23.6358,
+"lon": -49.8022
+},
+{
+"id": 3552106,
+"nome": "Socorro",
+"uf": "SP",
+"lat": -22.6205,
+"lon": -46.5283
+},
+{
+"id": 3552205,
+"nome": "Sorocaba",
+"uf": "SP",
+"lat": -23.4887,
+"lon": -47.4245
+},
+{
+"id": 3552304,
+"nome": "Sud Mennucci",
+"uf": "SP",
+"lat": -20.6532,
+"lon": -50.8966
+},
+{
+"id": 3552403,
+"nome": "Sumaré",
+"uf": "SP",
+"lat": -22.8426,
+"lon": -47.2594
+},
+{
+"id": 3552551,
+"nome": "Suzanápolis",
+"uf": "SP",
+"lat": -20.4848,
+"lon": -51.0732
+},
+{
+"id": 3548708,
+"nome": "São Bernardo do Campo",
+"uf": "SP",
+"lat": -23.7807,
+"lon": -46.569
+},
+{
+"id": 3548807,
+"nome": "São Caetano do Sul",
+"uf": "SP",
+"lat": -23.6216,
+"lon": -46.5652
+},
+{
+"id": 3548906,
+"nome": "São Carlos",
+"uf": "SP",
+"lat": -21.8973,
+"lon": -47.8695
+},
+{
+"id": 4124608,
+"nome": "São Carlos do Ivaí",
+"uf": "PR",
+"lat": -23.3663,
+"lon": -52.496
+},
+{
+"id": 3549003,
+"nome": "São Francisco",
+"uf": "SP",
+"lat": -20.3576,
+"lon": -50.6912
+},
+{
+"id": 3161304,
+"nome": "São Francisco de Sales",
+"uf": "MG",
+"lat": -19.7827,
+"lon": -49.8662
+},
+{
+"id": 4124707,
+"nome": "São Jerônimo da Serra",
+"uf": "PR",
+"lat": -23.7175,
+"lon": -50.7822
+},
+{
+"id": 3549409,
+"nome": "São Joaquim da Barra",
+"uf": "SP",
+"lat": -20.5526,
+"lon": -47.9406
+},
+{
+"id": 4125308,
+"nome": "São Jorge do Ivaí",
+"uf": "PR",
+"lat": -23.4254,
+"lon": -52.3074
+},
+{
+"id": 4125357,
+"nome": "São Jorge do Patrocínio",
+"uf": "PR",
+"lat": -23.757,
+"lon": -53.9424
+},
+{
+"id": 3549508,
+"nome": "São José da Bela Vista",
+"uf": "SP",
+"lat": -20.5782,
+"lon": -47.6327
+},
+{
+"id": 4125407,
+"nome": "São José da Boa Vista",
+"uf": "PR",
+"lat": -23.9674,
+"lon": -49.6869
+},
+{
+"id": 3549706,
+"nome": "São José do Rio Pardo",
+"uf": "SP",
+"lat": -21.6183,
+"lon": -46.8935
+},
+{
+"id": 3549805,
+"nome": "São José do Rio Preto",
+"uf": "SP",
+"lat": -20.7667,
+"lon": -49.3779
+},
+{
+"id": 3549102,
+"nome": "São João da Boa Vista",
+"uf": "SP",
+"lat": -21.9876,
+"lon": -46.8003
+},
+{
+"id": 3549201,
+"nome": "São João das Duas Pontes",
+"uf": "SP",
+"lat": -20.4032,
+"lon": -50.3818
+},
+{
+"id": 3549250,
+"nome": "São João de Iracema",
+"uf": "SP",
+"lat": -20.5123,
+"lon": -50.3665
+},
+{
+"id": 4124905,
+"nome": "São João do Caiuá",
+"uf": "PR",
+"lat": -22.8328,
+"lon": -52.3166
+},
+{
+"id": 4125001,
+"nome": "São João do Ivaí",
+"uf": "PR",
+"lat": -23.9781,
+"lon": -51.8645
+},
+{
+"id": 3549300,
+"nome": "São João do Pau d'Alho",
+"uf": "SP",
+"lat": -21.2123,
+"lon": -51.6681
+},
+{
+"id": 3549953,
+"nome": "São Lourenço da Serra",
+"uf": "SP",
+"lat": -23.8484,
+"lon": -46.9495
+},
+{
+"id": 4125555,
+"nome": "São Manoel do Paraná",
+"uf": "PR",
+"lat": -23.3748,
+"lon": -52.6197
+},
+{
+"id": 3550100,
+"nome": "São Manuel",
+"uf": "SP",
+"lat": -22.6961,
+"lon": -48.5543
+},
+{
+"id": 3550209,
+"nome": "São Miguel Arcanjo",
+"uf": "SP",
+"lat": -23.9029,
+"lon": -48.0054
+},
+{
+"id": 3550308,
+"nome": "São Paulo",
+"uf": "SP",
+"lat": -23.6385,
+"lon": -46.6442
+},
+{
+"id": 3550407,
+"nome": "São Pedro",
+"uf": "SP",
+"lat": -22.5647,
+"lon": -47.8814
+},
+{
+"id": 3163904,
+"nome": "São Pedro da União",
+"uf": "MG",
+"lat": -21.1313,
+"lon": -46.6424
+},
+{
+"id": 4125803,
+"nome": "São Pedro do Ivaí",
+"uf": "PR",
+"lat": -23.8481,
+"lon": -51.872
+},
+{
+"id": 4125902,
+"nome": "São Pedro do Paraná",
+"uf": "PR",
+"lat": -22.7944,
+"lon": -53.1902
+},
+{
+"id": 3550506,
+"nome": "São Pedro do Turvo",
+"uf": "SP",
+"lat": -22.6816,
+"lon": -49.7739
+},
+{
+"id": 3550605,
+"nome": "São Roque",
+"uf": "SP",
+"lat": -23.5387,
+"lon": -47.1203
+},
+{
+"id": 3164308,
+"nome": "São Roque de Minas",
+"uf": "MG",
+"lat": -20.2014,
+"lon": -46.5106
+},
+{
+"id": 4126009,
+"nome": "São Sebastião da Amoreira",
+"uf": "PR",
+"lat": -23.4379,
+"lon": -50.7261
+},
+{
+"id": 3550803,
+"nome": "São Sebastião da Grama",
+"uf": "SP",
+"lat": -21.752,
+"lon": -46.7609
+},
+{
+"id": 3164704,
+"nome": "São Sebastião do Paraíso",
+"uf": "MG",
+"lat": -20.9178,
+"lon": -47.0287
+},
+{
+"id": 3550902,
+"nome": "São Simão",
+"uf": "SP",
+"lat": -21.4627,
+"lon": -47.5648
+},
+{
+"id": 3165107,
+"nome": "São Tomás de Aquino",
+"uf": "MG",
+"lat": -20.7847,
+"lon": -47.1312
+},
+{
+"id": 4126108,
+"nome": "São Tomé",
+"uf": "PR",
+"lat": -23.5252,
+"lon": -52.5491
+},
+{
+"id": 3552601,
+"nome": "Tabapuã",
+"uf": "SP",
+"lat": -20.9485,
+"lon": -49.0157
+},
+{
+"id": 3552700,
+"nome": "Tabatinga",
+"uf": "SP",
+"lat": -21.7144,
+"lon": -48.6307
+},
+{
+"id": 3552809,
+"nome": "Taboão da Serra",
+"uf": "SP",
+"lat": -23.6284,
+"lon": -46.8009
+},
+{
+"id": 3552908,
+"nome": "Taciba",
+"uf": "SP",
+"lat": -22.5105,
+"lon": -51.3321
+},
+{
+"id": 3553005,
+"nome": "Taguaí",
+"uf": "SP",
+"lat": -23.4877,
+"lon": -49.3968
+},
+{
+"id": 3553104,
+"nome": "Taiaçu",
+"uf": "SP",
+"lat": -21.1328,
+"lon": -48.5386
+},
+{
+"id": 3553203,
+"nome": "Taiúva",
+"uf": "SP",
+"lat": -21.1319,
+"lon": -48.43
+},
+{
+"id": 4126678,
+"nome": "Tamarana",
+"uf": "PR",
+"lat": -23.8221,
+"lon": -51.0378
+},
+{
+"id": 3553302,
+"nome": "Tambaú",
+"uf": "SP",
+"lat": -21.5919,
+"lon": -47.2635
+},
+{
+"id": 4126702,
+"nome": "Tamboara",
+"uf": "PR",
+"lat": -23.1936,
+"lon": -52.4629
+},
+{
+"id": 3553401,
+"nome": "Tanabi",
+"uf": "SP",
+"lat": -20.5377,
+"lon": -49.6845
+},
+{
+"id": 4126801,
+"nome": "Tapejara",
+"uf": "PR",
+"lat": -23.6394,
+"lon": -52.8971
+},
+{
+"id": 3168101,
+"nome": "Tapira",
+"uf": "MG",
+"lat": -19.9314,
+"lon": -46.8635
+},
+{
+"id": 4126900,
+"nome": "Tapira",
+"uf": "PR",
+"lat": -23.3072,
+"lon": -53.1333
+},
+{
+"id": 3553609,
+"nome": "Tapiratiba",
+"uf": "SP",
+"lat": -21.435,
+"lon": -46.7289
+},
+{
+"id": 3553500,
+"nome": "Tapiraí",
+"uf": "SP",
+"lat": -24.0039,
+"lon": -47.5802
+},
+{
+"id": 3553658,
+"nome": "Taquaral",
+"uf": "SP",
+"lat": -21.0714,
+"lon": -48.3834
+},
+{
+"id": 3553708,
+"nome": "Taquaritinga",
+"uf": "SP",
+"lat": -21.4263,
+"lon": -48.5361
+},
+{
+"id": 3553807,
+"nome": "Taquarituba",
+"uf": "SP",
+"lat": -23.5363,
+"lon": -49.2427
+},
+{
+"id": 3553856,
+"nome": "Taquarivaí",
+"uf": "SP",
+"lat": -23.9298,
+"lon": -48.6939
+},
+{
+"id": 5007976,
+"nome": "Taquarussu",
+"uf": "MS",
+"lat": -22.7213,
+"lon": -53.4694
+},
+{
+"id": 3553906,
+"nome": "Tarabai",
+"uf": "SP",
+"lat": -22.3676,
+"lon": -51.6248
+},
+{
+"id": 3553955,
+"nome": "Tarumã",
+"uf": "SP",
+"lat": -22.7606,
+"lon": -50.5941
+},
+{
+"id": 3554003,
+"nome": "Tatuí",
+"uf": "SP",
+"lat": -23.3627,
+"lon": -47.9051
+},
+{
+"id": 3554201,
+"nome": "Tejupá",
+"uf": "SP",
+"lat": -23.345,
+"lon": -49.3167
+},
+{
+"id": 4127106,
+"nome": "Telêmaco Borba",
+"uf": "PR",
+"lat": -24.2571,
+"lon": -50.5176
+},
+{
+"id": 3554300,
+"nome": "Teodoro Sampaio",
+"uf": "SP",
+"lat": -22.4475,
+"lon": -52.3726
+},
+{
+"id": 4127205,
+"nome": "Terra Boa",
+"uf": "PR",
+"lat": -23.656,
+"lon": -52.3493
+},
+{
+"id": 4127304,
+"nome": "Terra Rica",
+"uf": "PR",
+"lat": -22.7284,
+"lon": -52.7188
+},
+{
+"id": 3554409,
+"nome": "Terra Roxa",
+"uf": "SP",
+"lat": -20.7784,
+"lon": -48.3343
+},
+{
+"id": 3554508,
+"nome": "Tietê",
+"uf": "SP",
+"lat": -23.0447,
+"lon": -47.7183
+},
+{
+"id": 3554607,
+"nome": "Timburi",
+"uf": "SP",
+"lat": -23.1957,
+"lon": -49.5988
+},
+{
+"id": 4127809,
+"nome": "Tomazina",
+"uf": "PR",
+"lat": -23.6939,
+"lon": -49.972
+},
+{
+"id": 3554656,
+"nome": "Torre de Pedra",
+"uf": "SP",
+"lat": -23.251,
+"lon": -48.2009
+},
+{
+"id": 3554706,
+"nome": "Torrinha",
+"uf": "SP",
+"lat": -22.4659,
+"lon": -48.1662
+},
+{
+"id": 3554755,
+"nome": "Trabiju",
+"uf": "SP",
+"lat": -22.0306,
+"lon": -48.3437
+},
+{
+"id": 3554904,
+"nome": "Três Fronteiras",
+"uf": "SP",
+"lat": -20.2936,
+"lon": -50.873
+},
+{
+"id": 5008305,
+"nome": "Três Lagoas",
+"uf": "MS",
+"lat": -20.4632,
+"lon": -52.1577
+},
+{
+"id": 3554953,
+"nome": "Tuiuti",
+"uf": "SP",
+"lat": -22.8297,
+"lon": -46.6664
+},
+{
+"id": 4127908,
+"nome": "Tuneiras do Oeste",
+"uf": "PR",
+"lat": -23.8889,
+"lon": -52.8253
+},
+{
+"id": 3555109,
+"nome": "Tupi Paulista",
+"uf": "SP",
+"lat": -21.3878,
+"lon": -51.6039
+},
+{
+"id": 3555000,
+"nome": "Tupã",
+"uf": "SP",
+"lat": -21.9529,
+"lon": -50.5228
+},
+{
+"id": 3555208,
+"nome": "Turiúba",
+"uf": "SP",
+"lat": -20.9507,
+"lon": -50.11
+},
+{
+"id": 3555307,
+"nome": "Turmalina",
+"uf": "SP",
+"lat": -20.0717,
+"lon": -50.467
+},
+{
+"id": 3555356,
+"nome": "Ubarana",
+"uf": "SP",
+"lat": -21.2192,
+"lon": -49.7447
+},
+{
+"id": 3170107,
+"nome": "Uberaba",
+"uf": "MG",
+"lat": -19.5866,
+"lon": -47.9698
+},
+{
+"id": 3555505,
+"nome": "Ubirajara",
+"uf": "SP",
+"lat": -22.5416,
+"lon": -49.6679
+},
+{
+"id": 3555604,
+"nome": "Uchoa",
+"uf": "SP",
+"lat": -20.9241,
+"lon": -49.1615
+},
+{
+"id": 4128104,
+"nome": "Umuarama",
+"uf": "PR",
+"lat": -23.6714,
+"lon": -53.4131
+},
+{
+"id": 4128302,
+"nome": "Uniflor",
+"uf": "PR",
+"lat": -23.0596,
+"lon": -52.1029
+},
+{
+"id": 3555703,
+"nome": "União Paulista",
+"uf": "SP",
+"lat": -20.8849,
+"lon": -49.8838
+},
+{
+"id": 4128401,
+"nome": "Uraí",
+"uf": "PR",
+"lat": -23.2008,
+"lon": -50.8384
+},
+{
+"id": 3555901,
+"nome": "Uru",
+"uf": "SP",
+"lat": -21.7581,
+"lon": -49.2952
+},
+{
+"id": 3556008,
+"nome": "Urupês",
+"uf": "SP",
+"lat": -21.2098,
+"lon": -49.2644
+},
+{
+"id": 3555802,
+"nome": "Urânia",
+"uf": "SP",
+"lat": -20.1941,
+"lon": -50.661
+},
+{
+"id": 3556107,
+"nome": "Valentim Gentil",
+"uf": "SP",
+"lat": -20.4153,
+"lon": -50.1091
+},
+{
+"id": 3556206,
+"nome": "Valinhos",
+"uf": "SP",
+"lat": -22.9816,
+"lon": -46.9807
+},
+{
+"id": 3556305,
+"nome": "Valparaíso",
+"uf": "SP",
+"lat": -21.1896,
+"lon": -50.9194
+},
+{
+"id": 3556453,
+"nome": "Vargem Grande Paulista",
+"uf": "SP",
+"lat": -23.6211,
+"lon": -47.0232
+},
+{
+"id": 3556404,
+"nome": "Vargem Grande do Sul",
+"uf": "SP",
+"lat": -21.8686,
+"lon": -46.8891
+},
+{
+"id": 4128534,
+"nome": "Ventania",
+"uf": "PR",
+"lat": -24.1973,
+"lon": -50.2422
+},
+{
+"id": 3556602,
+"nome": "Vera Cruz",
+"uf": "SP",
+"lat": -22.2372,
+"lon": -49.8313
+},
+{
+"id": 3171105,
+"nome": "Veríssimo",
+"uf": "MG",
+"lat": -19.6026,
+"lon": -48.3591
+},
+{
+"id": 3556701,
+"nome": "Vinhedo",
+"uf": "SP",
+"lat": -23.0612,
+"lon": -46.9719
+},
+{
+"id": 3556800,
+"nome": "Viradouro",
+"uf": "SP",
+"lat": -20.8623,
+"lon": -48.3087
+},
+{
+"id": 3556909,
+"nome": "Vista Alegre do Alto",
+"uf": "SP",
+"lat": -21.183,
+"lon": -48.6471
+},
+{
+"id": 3556958,
+"nome": "Vitória Brasil",
+"uf": "SP",
+"lat": -20.1926,
+"lon": -50.4797
+},
+{
+"id": 3557006,
+"nome": "Votorantim",
+"uf": "SP",
+"lat": -23.5871,
+"lon": -47.3986
+},
+{
+"id": 3557105,
+"nome": "Votuporanga",
+"uf": "SP",
+"lat": -20.4661,
+"lon": -50.0055
+},
+{
+"id": 3556503,
+"nome": "Várzea Paulista",
+"uf": "SP",
+"lat": -23.2089,
+"lon": -46.8222
+},
+{
+"id": 4128500,
+"nome": "Wenceslau Braz",
+"uf": "PR",
+"lat": -23.8752,
+"lon": -49.7825
+},
+{
+"id": 4128807,
+"nome": "Xambrê",
+"uf": "PR",
+"lat": -23.7293,
+"lon": -53.6009
+},
+{
+"id": 3557154,
+"nome": "Zacarias",
+"uf": "SP",
+"lat": -21.1306,
+"lon": -50.0458
+},
+{
+"id": 5000203,
+"nome": "Água Clara",
+"uf": "MS",
+"lat": -20.0151,
+"lon": -52.8648
+},
+{
+"id": 3100708,
+"nome": "Água Comprida",
+"uf": "MG",
+"lat": -19.992,
+"lon": -48.0853
+},
+{
+"id": 3500402,
+"nome": "Águas da Prata",
+"uf": "SP",
+"lat": -21.8993,
+"lon": -46.6961
+},
+{
+"id": 3500501,
+"nome": "Águas de Lindóia",
+"uf": "SP",
+"lat": -22.4751,
+"lon": -46.6092
+},
+{
+"id": 3500550,
+"nome": "Águas de Santa Bárbara",
+"uf": "SP",
+"lat": -22.8633,
+"lon": -49.2472
+},
+{
+"id": 3500600,
+"nome": "Águas de São Pedro",
+"uf": "SP",
+"lat": -22.6003,
+"lon": -47.8734
+},
+{
+"id": 3501202,
+"nome": "Álvares Florence",
+"uf": "SP",
+"lat": -20.2921,
+"lon": -49.9083
+},
+{
+"id": 3501301,
+"nome": "Álvares Machado",
+"uf": "SP",
+"lat": -22.1226,
+"lon": -51.4984
+},
+{
+"id": 3501400,
+"nome": "Álvaro de Carvalho",
+"uf": "SP",
+"lat": -22.0868,
+"lon": -49.7519
+},
+{
+"id": 4101150,
+"nome": "Ângulo",
+"uf": "PR",
+"lat": -23.1933,
+"lon": -51.9235
+},
+{
+"id": 3533809,
+"nome": "Óleo",
+"uf": "SP",
+"lat": -22.9539,
+"lon": -49.3648
+}
+]

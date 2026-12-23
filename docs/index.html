@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ulmo · rain nowcasting from the IPMet radars</title>
+  <meta name="description" content="Short-term rain forecasting with the IPMet/UNESP weather radars. Runs locally; installable as a PWA.">
+  <link rel="icon" href="icone.png">
+  <style>
+    :root {
+      --azul: #1f6fb2;
+      --escuro: #123a5c;
+      --fundo: #eef3f8;
+      --texto: #1d2733;
+      --suave: #5b6b7c;
+      --borda: #d7e1ea;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--texto);
+      background: var(--fundo);
+    }
+    header {
+      display: flex; align-items: center; gap: 14px;
+      padding: 18px 22px; color: #fff;
+      background: linear-gradient(160deg, #1f6fb2, #123a5c);
+    }
+    header img { width: 48px; height: 48px; border-radius: 12px; }
+    header h1 { margin: 0; font-size: 22px; letter-spacing: .3px; }
+    header p { margin: 0; opacity: .8; font-size: 13px; }
+
+    main { max-width: 900px; margin: 0 auto; padding: 26px 22px 40px; }
+
+    .hero h2 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; color: var(--escuro); }
+    .hero p { margin: 0 0 8px; color: var(--suave); font-size: 17px; max-width: 640px; }
+    .aviso {
+      margin: 18px 0 6px; padding: 10px 14px;
+      border-left: 4px solid var(--azul); background: #e4eef8; border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .grade {
+      display: grid; gap: 12px; margin: 26px 0;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    .cartao {
+      background: #fff; border: 1px solid var(--borda); border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .cartao h3 { margin: 0 0 4px; font-size: 15px; color: var(--escuro); }
+    .cartao p { margin: 0; font-size: 13.5px; color: var(--suave); }
+
+    h2.secao { font-size: 19px; margin: 28px 0 10px; color: var(--escuro); }
+    pre {
+      background: #102a42; color: #dbeeff; padding: 14px 16px; border-radius: 10px;
+      overflow-x: auto; font-size: 13.5px; line-height: 1.5;
+    }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    p code, li code { background: #e3ecf4; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+    ul { padding-left: 20px; }
+    li { margin: 3px 0; }
+
+    footer {
+      border-top: 1px solid var(--borda); margin-top: 34px; padding-top: 16px;
+      font-size: 13px; color: var(--suave);
+      display: flex; flex-wrap: wrap; gap: 8px 18px;
+    }
+    a { color: var(--azul); }
+  </style>
+</head>
+<body>
+<header>
+  <img src="icone.png" alt="">
+  <div>
+    <h1>Ulmo</h1>
+    <p>short-term rain nowcasting · IPMet/UNESP radars</p>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>Will it rain here? When will it stop?</h2>
+    <p>Ulmo reads the public radar feed of IPMet/UNESP (Bauru and Presidente
+      Prudente), advects the rain cells with the official motion vectors and
+      answers those two questions for any point inside coverage.</p>
+    <div class="aviso">
+      <strong>Runs locally.</strong> The forecast needs a Python backend
+      (radar fetching, nowcasting, SQLite, notifications), which GitHub Pages
+      cannot run. Clone the repository and start it on your machine or phone.
+    </div>
+  </section>
+
+  <section class="grade">
+    <div class="cartao">
+      <h3>Radar nowcast</h3>
+      <p>Observed frames animated with 60 minutes of advected forecast and
+        probability from a 12-member ensemble.</p>
+    </div>
+    <div class="cartao">
+      <h3>Anywhere in coverage</h3>
+      <p>Search 853 municipalities, use the browser GPS, drag the marker or
+        save favourite points.</p>
+    </div>
+    <div class="cartao">
+      <h3>PWA + alerts</h3>
+      <p>Installable, versioned interface; local notifications and Android
+        alerts from the Termux monitor.</p>
+    </div>
+    <div class="cartao">
+      <h3>History</h3>
+      <p>Every query is stored in a local SQLite database, with charts and a
+        90-day retention.</p>
+    </div>
+  </section>
+
+  <h2 class="secao">Quick start</h2>
+  <pre><code>git clone git@github.com:BrunoGiubilei/ulmo.git
+cd ulmo
+./ulmo.py</code></pre>
+  <p>Python 3.9+, no third-party packages. The app opens at
+    <code>http://127.0.0.1:8765/</code>.</p>
+
+  <h2 class="secao">On the phone (Termux)</h2>
+  <pre><code>./instalar-termux.sh
+# then open http://localhost:8765 and install it as a PWA</code></pre>
+  <p>Install <em>Termux:API</em> and <em>Termux:Widget</em> from F-Droid. The
+    widget starts the server and the background monitor; the monitor sends
+    rain notifications with sound even when the browser is closed.</p>
+
+  <h2 class="secao">What is inside</h2>
+  <ul>
+    <li>Pure-standard-library Python: PNG codec, radar grid, advection, HTTP server.</li>
+    <li>SQLite for cities, points, query history and notification de-duplication.</li>
+    <li>Vanilla JS + Leaflet front end, service worker with hash-based versioning.</li>
+  </ul>
+
+  <footer>
+    <span>Data: IPMet/UNESP · IBGE · OpenStreetMap</span>
+    <span><a href="https://github.com/BrunoGiubilei/ulmo">github.com/BrunoGiubilei/ulmo</a></span>
+    <span>MIT License</span>
+  </footer>
+</main>
+</body>
+</html>

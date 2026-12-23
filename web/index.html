@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123a5c">
+  <meta name="description" content="Previsão de chuva de curto prazo com os radares do IPMet/UNESP.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Ulmo · chuva agora e nas próximas horas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%97%88%3C/text%3E%3C/svg%3E">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icones/apple-180.png">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<header>
+  <div class="marca">
+    <span class="logo">◈</span>
+    <div>
+      <h1>Ulmo</h1>
+      <p>chuva agora e nas próximas horas</p>
+    </div>
+  </div>
+
+  <div class="busca-linha">
+    <div class="busca-caixa">
+      <input id="busca" type="search" placeholder="Buscar cidade…" autocomplete="off"
+             aria-label="Buscar cidade" enterkeyhint="search">
+      <ul id="sugestoes" hidden></ul>
+    </div>
+    <button id="gps" type="button" title="Usar minha localização">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+      <span>Minha localização</span>
+    </button>
+  </div>
+
+  <div class="topo-dir">
+    <span id="atualizado" class="miudo">carregando…</span>
+    <button id="btnAtualizar" type="button" title="Buscar dados novos">↻</button>
+  </div>
+</header>
+
+<div id="banner-versao" hidden>
+  <span>Nova versão do Ulmo disponível.</span>
+  <button id="aplicar-versao" type="button">Atualizar</button>
+</div>
+
+<main>
+  <div id="mapa" aria-label="Mapa do radar"></div>
+
+  <aside>
+    <button id="alca" type="button" aria-label="Abrir ou fechar o painel"><span></span></button>
+
+    <section class="cartao" id="cartao-ponto">
+      <div class="titulo-linha">
+        <h2 id="nome-ponto">—</h2>
+        <span id="selo-cobertura" class="selo"></span>
+        <button id="salvar-ponto" type="button" title="Salvar este ponto" aria-label="Salvar este ponto">☆</button>
+      </div>
+      <p id="resumo" class="resumo">Carregando os dados do radar…</p>
+      <p id="detalhe" class="miudo"></p>
+      <p id="dica-nuvem" class="miudo"></p>
+      <canvas id="grafico"></canvas>
+      <p id="calibracao" class="miudo"></p>
+      <p id="aviso-permissao" class="miudo"></p>
+      <button id="ativar-avisos" type="button" hidden>🔔 Avisar neste navegador</button>
+    </section>
+
+    <section class="cartao">
+      <div class="titulo-linha">
+        <h2>Linha do tempo</h2>
+        <span id="rotulo-tempo" class="miudo"></span>
+      </div>
+      <input type="range" id="tempo" min="0" max="0" value="0" aria-label="Quadro">
+      <div class="botoes">
+        <button id="tocar" type="button" aria-label="Animar">▶</button>
+        <button id="anterior" type="button" title="Quadro anterior">⏮</button>
+        <button id="proximo" type="button" title="Próximo quadro">⏭</button>
+        <label class="opacidade">Opacidade
+          <input type="range" id="opacidade" min="20" max="100" value="80">
+        </label>
+      </div>
+    </section>
+
+    <section class="cartao">
+      <div class="titulo-linha">
+        <h2>Camadas extras</h2>
+        <span id="rotulo-extras" class="miudo"></span>
+      </div>
+      <label class="opcao"><input type="checkbox" id="alternar-sat"> Nuvens (satélite IR)</label>
+      <label class="opcao"><input type="checkbox" id="alternar-acum"> Acumulado 1 h (oficial)</label>
+    </section>
+
+    <section class="cartao" id="cartao-app">
+      <h2>Aplicativo</h2>
+      <div class="botoes">
+        <button id="btnInstalar" type="button" hidden>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M11 3h2v10.17l3.59-3.58L18 11l-6 6-6-6 1.41-1.41L11 13.17V3zM5 19h14v2H5z"/></svg>
+          Instalar app
+        </button>
+        <button id="ativar-avisos" type="button" hidden>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6v-5a7 7 0 0 0-5.5-6.84V3a1.5 1.5 0 0 0-3 0v1.16A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2z"/></svg>
+          <span id="rotulo-avisos">Avisar neste navegador</span>
+        </button>
+      </div>
+      <p class="miudo">Instale para abrir em tela cheia. Para avisos com o app fechado, rode o monitor no Termux.</p>
+    </section>
+
+    <section class="cartao" id="cartao-pontos">
+      <h2>Meus pontos</h2>
+      <div id="lista-pontos" class="chips"></div>
+      <p class="miudo">☆ salva o ponto atual · ◉ indica pontos com aviso ligado (o monitor do Termux envia a notificação)</p>
+    </section>
+
+    <section class="cartao" id="cartao-historico" hidden>
+      <div class="titulo-linha">
+        <h2>Histórico</h2>
+        <span id="historico-resumo" class="miudo"></span>
+      </div>
+      <canvas id="grafico-historico"></canvas>
+      <ul id="lista-historico" class="miudo"></ul>
+    </section>
+
+    <section class="cartao" id="cartao-legenda">
+      <h2>Intensidade</h2>
+      <div class="legenda"></div>
+      <p class="miudo">Cores do radar IPMet: ciano (fraca) → verde → amarelo → laranja → vermelho → magenta (forte). A taxa em mm/h é uma estimativa.</p>
+    </section>
+
+    <section class="cartao" id="cartao-alertas" hidden>
+      <h2>Alertas do IPMet</h2>
+      <div id="alertas"></div>
+    </section>
+
+    <p class="miudo credito">Dados: IPMet/UNESP · previsão por advecção (CTREC) ·
+      feito para consulta local, sem valor oficial de alerta.</p>
+  </aside>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
